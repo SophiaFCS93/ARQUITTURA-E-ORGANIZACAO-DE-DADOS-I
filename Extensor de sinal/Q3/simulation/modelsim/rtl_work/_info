@@ -1,0 +1,26 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\sophi\OneDrive\햞ea de Trabalho\PRATICA3FINAL\Q3\simulation\modelsim
+vExtent
+!i10b 1
+!s100 W>0fog32g5dNe_ITi=Pc`1
+IU7]AIFb5_ej6RdaCo5X783
+VAIb1XS31DO86d1C_Aib4V0
+Z1 dC:\Users\sophi\OneDrive\햞ea de Trabalho\PRATICA3FINAL\Q3\simulation\modelsim
+w1733951729
+8C:/Users/sophi/OneDrive/햞ea de Trabalho/PRATICA3FINAL/Q3/Extent.v
+FC:/Users/sophi/OneDrive/햞ea de Trabalho/PRATICA3FINAL/Q3/Extent.v
+L0 5
+OV;L;10.1d;51
+r1
+!s85 0
+31
+!s108 1733951762.886000
+!s107 C:/Users/sophi/OneDrive/햞ea de Trabalho/PRATICA3FINAL/Q3/Extent.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sophi/OneDrive/햞ea de Trabalho/PRATICA3FINAL/Q3|C:/Users/sophi/OneDrive/햞ea de Trabalho/PRATICA3FINAL/Q3/Extent.v|
+!s101 -O0
+o-vlog01compat -work work -O0
+!s92 -vlog01compat -work work {+incdir+C:/Users/sophi/OneDrive/햞ea de Trabalho/PRATICA3FINAL/Q3} -O0
+n@extent

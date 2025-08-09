@@ -1,0 +1,29 @@
+# Reading C:/altera/13.0sp1/modelsim_ase/tcl/vsim/pref.tcl 
+# do bancoRegistradores_run_msim_rtl_verilog.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Copying C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# 
+# vlog -vlog01compat -work work +incdir+C:/Users/sophi/OneDrive/Área\ de\ Trabalho/PRATICA3FINAL/Q5 {C:/Users/sophi/OneDrive/Área de Trabalho/PRATICA3FINAL/Q5/bancoRegistradores.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module bancoRegistradores
+# 
+# Top level modules:
+# 	bancoRegistradores
+# 
+vsim work.bancoRegistradores
+# vsim work.bancoRegistradores 
+# Loading work.bancoRegistradores
+add wave -position end  sim:/bancoRegistradores/SW
+add wave -position end  sim:/bancoRegistradores/HEX0
+add wave -position end  sim:/bancoRegistradores/HEX1
+# Can't move the Now cursor.
+add wave -position end  sim:/bancoRegistradores/HEX2
+force -freeze sim:/bancoRegistradores/SW 00000000000000001 0
+run

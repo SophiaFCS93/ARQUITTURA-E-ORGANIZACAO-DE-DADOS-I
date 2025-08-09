@@ -1,0 +1,46 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\sophi\OneDrive\햞ea de Trabalho\PRATICA3FINAL\Q2\simulation\modelsim
+vdecodificador
+!i10b 1
+!s100 24UeEM3FdiMc_]c`a8_bQ2
+IGX]V;>KTWnmXCCYa2zNRY0
+VGjSPh<WTiKMoX9d@O2JRa1
+Z1 dC:\Users\sophi\OneDrive\햞ea de Trabalho\PRATICA3FINAL\Q2\simulation\modelsim
+Z2 w1733944060
+Z3 8C:/Users/sophi/OneDrive/햞ea de Trabalho/PRATICA3FINAL/Q2/muxG41.v
+Z4 FC:/Users/sophi/OneDrive/햞ea de Trabalho/PRATICA3FINAL/Q2/muxG41.v
+L0 13
+Z5 OV;L;10.1d;51
+r1
+!s85 0
+31
+Z6 !s108 1733944088.684000
+Z7 !s107 C:/Users/sophi/OneDrive/햞ea de Trabalho/PRATICA3FINAL/Q2/muxG41.v|
+Z8 !s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sophi/OneDrive/햞ea de Trabalho/PRATICA3FINAL/Q2|C:/Users/sophi/OneDrive/햞ea de Trabalho/PRATICA3FINAL/Q2/muxG41.v|
+!s101 -O0
+Z9 o-vlog01compat -work work -O0
+Z10 !s92 -vlog01compat -work work {+incdir+C:/Users/sophi/OneDrive/햞ea de Trabalho/PRATICA3FINAL/Q2} -O0
+vmuxG41
+!i10b 1
+!s100 T_1R;nz6XbW8kgEo0SXAA1
+ImP5QlQ2gN5GDgaFA[K2>62
+Vno?43d6e[]aMbReS<bLC92
+R1
+R2
+R3
+R4
+L0 3
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!s101 -O0
+R9
+R10
+nmux@g41

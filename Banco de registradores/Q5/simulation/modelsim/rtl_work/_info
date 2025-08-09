@@ -1,0 +1,26 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\sophi\OneDrive\햞ea de Trabalho\PRATICA3FINAL\Q5\simulation\modelsim
+vbancoRegistradores
+!i10b 1
+!s100 @]1iG;T?<<J8K;@XEzD1k1
+IV@K]``UNi:>ekK8@CHG3N1
+Ve_[ld7Sgl3QgNNloB4Tj93
+Z1 dC:\Users\sophi\OneDrive\햞ea de Trabalho\PRATICA3FINAL\Q5\simulation\modelsim
+w1734035762
+8C:/Users/sophi/OneDrive/햞ea de Trabalho/PRATICA3FINAL/Q5/bancoRegistradores.v
+FC:/Users/sophi/OneDrive/햞ea de Trabalho/PRATICA3FINAL/Q5/bancoRegistradores.v
+L0 6
+OV;L;10.1d;51
+r1
+!s85 0
+31
+!s108 1734128979.272000
+!s107 C:/Users/sophi/OneDrive/햞ea de Trabalho/PRATICA3FINAL/Q5/bancoRegistradores.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/sophi/OneDrive/햞ea de Trabalho/PRATICA3FINAL/Q5|C:/Users/sophi/OneDrive/햞ea de Trabalho/PRATICA3FINAL/Q5/bancoRegistradores.v|
+!s101 -O0
+o-vlog01compat -work work -O0
+!s92 -vlog01compat -work work {+incdir+C:/Users/sophi/OneDrive/햞ea de Trabalho/PRATICA3FINAL/Q5} -O0
+nbanco@registradores

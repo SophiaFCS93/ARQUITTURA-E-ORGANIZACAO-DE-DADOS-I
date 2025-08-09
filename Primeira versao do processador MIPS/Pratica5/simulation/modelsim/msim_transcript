@@ -1,0 +1,133 @@
+# Reading C:/altera/13.0sp1/modelsim_ase/tcl/vsim/pref.tcl 
+# do microcpu_run_msim_rtl_verilog.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Copying C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# 
+# vlog -vlog01compat -work work +incdir+C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4 {C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/microcpu.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module microcpu
+# 
+# Top level modules:
+# 	microcpu
+# vlog -vlog01compat -work work +incdir+C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4 {C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/ULA.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module ULA
+# 
+# Top level modules:
+# 	ULA
+# vlog -vlog01compat -work work +incdir+C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4 {C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/registrador.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module registrador
+# 
+# Top level modules:
+# 	registrador
+# vlog -vlog01compat -work work +incdir+C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4 {C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/PC.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module PC
+# 
+# Top level modules:
+# 	PC
+# vlog -vlog01compat -work work +incdir+C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4 {C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/SomadorCompleto.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module SomadorCompleto
+# -- Compiling module FullAdder1Bit
+# 
+# Top level modules:
+# 	SomadorCompleto
+# vlog -vlog01compat -work work +incdir+C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4 {C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/InstructionMemory.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module InstructionMemory
+# 
+# Top level modules:
+# 	InstructionMemory
+# vlog -vlog01compat -work work +incdir+C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/output_files {C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/output_files/SignExtend.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module SignExtend
+# 
+# Top level modules:
+# 	SignExtend
+# vlog -vlog01compat -work work +incdir+C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/output_files {C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/output_files/MUX.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module MUX
+# 
+# Top level modules:
+# 	MUX
+# vlog -vlog01compat -work work +incdir+C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/output_files {C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/output_files/ControlUnit.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module ControlUnit
+# 
+# Top level modules:
+# 	ControlUnit
+# vlog -vlog01compat -work work +incdir+C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4 {C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/ALUcontr.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module ALUcontr
+# 
+# Top level modules:
+# 	ALUcontr
+# 
+vsim work.microcpu
+# vsim work.microcpu 
+# Loading work.microcpu
+# Loading work.SomadorCompleto
+# Loading work.PC
+# Loading work.InstructionMemory
+# Loading work.SignExtend
+# Loading work.registrador
+# Loading work.ControlUnit
+# Loading work.MUX
+# Loading work.ALUcontr
+# Loading work.ULA
+# Loading work.FullAdder1Bit
+# ** Warning: (vsim-3017) C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/microcpu.v(50): [TFMPC] - Too few port connections. Expected 8, found 7.
+# 
+#         Region: /microcpu/adder_inst
+# ** Warning: (vsim-3722) C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/microcpu.v(50): [TFMPC] - Missing connection for port 'SLT_out'.
+# 
+# ** Warning: (vsim-3015) C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/microcpu.v(59): [PCDPC] - Port size (4 or 4) does not match connection size (32) for port 'load_value'. The port definition is at: C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/PC.v(5).
+# 
+#         Region: /microcpu/pc_inst
+# ** Warning: (vsim-3015) C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/microcpu.v(59): [PCDPC] - Port size (4 or 4) does not match connection size (32) for port 'pc_value'. The port definition is at: C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/PC.v(6).
+# 
+#         Region: /microcpu/pc_inst
+# ** Warning: (vsim-3017) C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/microcpu.v(116): [TFMPC] - Too few port connections. Expected 4, found 3.
+# 
+#         Region: /microcpu/controlALU
+# ** Warning: (vsim-3722) C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/microcpu.v(116): [TFMPC] - Missing connection for port 'ALUSrc'.
+# 
+# ** Warning: (vsim-3017) C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/microcpu.v(126): [TFMPC] - Too few port connections. Expected 8, found 6.
+# 
+#         Region: /microcpu/alu
+# ** Warning: (vsim-3015) C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/microcpu.v(126): [PCDPC] - Port size (16 or 16) does not match connection size (32) for port 'A'. The port definition is at: C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/ULA.v(9).
+# 
+#         Region: /microcpu/alu
+# ** Warning: (vsim-3015) C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/microcpu.v(126): [PCDPC] - Port size (16 or 16) does not match connection size (32) for port 'B'. The port definition is at: C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/ULA.v(9).
+# 
+#         Region: /microcpu/alu
+# ** Warning: (vsim-3015) C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/microcpu.v(126): [PCDPC] - Port size (16 or 16) does not match connection size (32) for port 'Result'. The port definition is at: C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/ULA.v(9).
+# 
+#         Region: /microcpu/alu
+# ** Warning: (vsim-3722) C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/microcpu.v(126): [TFMPC] - Missing connection for port 'Overflow'.
+# 
+# ** Warning: (vsim-3722) C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/microcpu.v(126): [TFMPC] - Missing connection for port 'SLT_out'.
+# 
+add wave -position end  sim:/microcpu/SW[17]
+force -freeze {sim:/microcpu/SW[17]} 1 0
+add wave -position end  sim:/microcpu/SW[16]
+force -freeze {sim:/microcpu/SW[16]} 1 0
+run
+add wave -position end  sim:/microcpu/SW[15]
+force -freeze {sim:/microcpu/SW[15]} 1 0
+run
+force -freeze {sim:/microcpu/SW[16]} 0 0
+run
+add wave -position end  sim:/microcpu/SW[14]
+force -freeze {sim:/microcpu/SW[14]} 0000000000001010 0
+run
+write format wave -window .main_pane.wave.interior.cs.body.pw.wf C:/Users/sophi/Downloads/Pratica4New/Pratica4/Pratica4/simulation/modelsim/wave.do

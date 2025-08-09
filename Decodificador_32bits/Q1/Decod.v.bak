@@ -1,0 +1,39 @@
+/* ENUNCIADO: Implemente o circuito de um decodificador que possua uma entrada de 32 bits e mostre nos displays de 7 segmentos o valor recebido em decimal.    */
+
+
+module Decod (input [6:0] SW, output [0:6] HEX0, output [3:0] DECIMAL);
+
+assign DECIMAL = SW[3:0]; //PARA EXIBIR NA APLICAÇÃO DA ONDA
+
+DecodInstancia decodd_inst (
+    .entradaBin(SW),
+    .outputSegmentos(HEX0)
+);
+
+endmodule
+
+
+module DecodInstancia(
+   input [6:0] entradaBin,
+    output reg [0:6] outputSegmentos
+
+);
+
+
+always @* begin
+    case (entradaBin)
+	     
+				8'b00000000: outputSegmentos = 7'b0000001; // Display 0
+            8'b00000001: outputSegmentos = 7'b1001111; // Display 1
+            8'b00000010: outputSegmentos = 7'b0010010; // Display 2
+            8'b00000011: outputSegmentos = 7'b0000110; // Display 3
+            8'b00000100: outputSegmentos = 7'b1001100; // Display 4
+            8'b00000101: outputSegmentos = 7'b0100100; // Display 5
+            8'b00000110: outputSegmentos = 7'b0100000; // Display 6
+            8'b00000111: outputSegmentos = 7'b0001111; // Display 7
+            8'b00001000: outputSegmentos = 7'b0000000; // Display 8
+            8'b00001001: outputSegmentos = 7'b0000100; // Display 9
+            default: outputSegmentos = 7'b1111111; // Default case (off)
+    endcase
+end
+endmodule

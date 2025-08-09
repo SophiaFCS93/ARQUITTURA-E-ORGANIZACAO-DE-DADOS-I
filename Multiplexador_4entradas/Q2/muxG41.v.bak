@@ -1,0 +1,28 @@
+//2.Implemente o circuito de um multiplexador com 4 entradas, um seletor e uma saída.
+
+module muxG41 (input [1:0]SW, output [0:6]HEX0);
+ 
+
+    decodificador dec_unidades (SW, HEX0);
+
+endmodule // finaliza module
+
+
+module decodificador ( entrada, segmentos );
+input [1:0] entrada;
+output reg [0:6] segmentos;
+ 
+ always@(*) begin	
+	case ({entrada}) // concatenar
+	
+		4'b00:	segmentos = 7'b0000001;
+		4'b01:	segmentos = 7'b1001111;
+		4'b10:	segmentos = 7'b0010010;
+		4'b11:	segmentos = 7'b0000110;
+	
+	
+		default:	segmentos = 7'b1111111;
+	endcase
+end	
+
+endmodule 

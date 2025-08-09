@@ -1,0 +1,1774 @@
+TimeQuest Timing Analyzer report for memoriadados
+Sun Jan 05 11:40:18 2025
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. TimeQuest Timing Analyzer Summary
+  3. Parallel Compilation
+  4. Clocks
+  5. Slow Model Fmax Summary
+  6. Slow Model Setup Summary
+  7. Slow Model Hold Summary
+  8. Slow Model Recovery Summary
+  9. Slow Model Removal Summary
+ 10. Slow Model Minimum Pulse Width Summary
+ 11. Slow Model Setup: 'SW[14]'
+ 12. Slow Model Setup: 'SW[16]'
+ 13. Slow Model Hold: 'SW[16]'
+ 14. Slow Model Hold: 'SW[14]'
+ 15. Slow Model Minimum Pulse Width: 'SW[16]'
+ 16. Slow Model Minimum Pulse Width: 'SW[14]'
+ 17. Slow Model Minimum Pulse Width: 'SW[17]'
+ 18. Setup Times
+ 19. Hold Times
+ 20. Clock to Output Times
+ 21. Minimum Clock to Output Times
+ 22. Fast Model Setup Summary
+ 23. Fast Model Hold Summary
+ 24. Fast Model Recovery Summary
+ 25. Fast Model Removal Summary
+ 26. Fast Model Minimum Pulse Width Summary
+ 27. Fast Model Setup: 'SW[14]'
+ 28. Fast Model Setup: 'SW[16]'
+ 29. Fast Model Hold: 'SW[16]'
+ 30. Fast Model Hold: 'SW[14]'
+ 31. Fast Model Minimum Pulse Width: 'SW[16]'
+ 32. Fast Model Minimum Pulse Width: 'SW[14]'
+ 33. Fast Model Minimum Pulse Width: 'SW[17]'
+ 34. Setup Times
+ 35. Hold Times
+ 36. Clock to Output Times
+ 37. Minimum Clock to Output Times
+ 38. Multicorner Timing Analysis Summary
+ 39. Setup Times
+ 40. Hold Times
+ 41. Clock to Output Times
+ 42. Minimum Clock to Output Times
+ 43. Setup Transfers
+ 44. Hold Transfers
+ 45. Report TCCS
+ 46. Report RSKM
+ 47. Unconstrained Paths
+ 48. TimeQuest Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++----------------------------------------------------------------------------------------+
+; TimeQuest Timing Analyzer Summary                                                      ;
++--------------------+-------------------------------------------------------------------+
+; Quartus II Version ; Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition ;
+; Revision Name      ; memoriadados                                                      ;
+; Device Family      ; Cyclone II                                                        ;
+; Device Name        ; EP2C35F672C6                                                      ;
+; Timing Models      ; Final                                                             ;
+; Delay Model        ; Combined                                                          ;
+; Rise/Fall Delays   ; Unavailable                                                       ;
++--------------------+-------------------------------------------------------------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 12     ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                             ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+------------+
+; Clock Name ; Type ; Period ; Frequency  ; Rise  ; Fall  ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets    ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+------------+
+; SW[14]     ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { SW[14] } ;
+; SW[16]     ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { SW[16] } ;
+; SW[17]     ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { SW[17] } ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+------------+
+
+
+---------------------------
+; Slow Model Fmax Summary ;
+---------------------------
+No paths to report.
+
+
++---------------------------------+
+; Slow Model Setup Summary        ;
++--------+--------+---------------+
+; Clock  ; Slack  ; End Point TNS ;
++--------+--------+---------------+
+; SW[14] ; -2.469 ; -17.194       ;
+; SW[16] ; -0.655 ; -22.543       ;
++--------+--------+---------------+
+
+
++--------------------------------+
+; Slow Model Hold Summary        ;
++--------+-------+---------------+
+; Clock  ; Slack ; End Point TNS ;
++--------+-------+---------------+
+; SW[16] ; 0.532 ; 0.000         ;
+; SW[14] ; 1.661 ; 0.000         ;
++--------+-------+---------------+
+
+
+-------------------------------
+; Slow Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Slow Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
++----------------------------------------+
+; Slow Model Minimum Pulse Width Summary ;
++--------+--------+----------------------+
+; Clock  ; Slack  ; End Point TNS        ;
++--------+--------+----------------------+
+; SW[16] ; -1.380 ; -65.380              ;
+; SW[14] ; -1.380 ; -15.380              ;
+; SW[17] ; -1.380 ; -5.380               ;
++--------+--------+----------------------+
+
+
++----------------------------------------------------------------------------------------------------------+
+; Slow Model Setup: 'SW[14]'                                                                               ;
++--------+------------+--------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node  ; To Node      ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------+--------------+--------------+-------------+--------------+------------+------------+
+; -2.469 ; memory~43  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 3.508      ;
+; -2.469 ; memory~43  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 3.508      ;
+; -2.468 ; memory~43  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 3.507      ;
+; -2.456 ; memory~43  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 3.495      ;
+; -2.449 ; memory~17  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 3.485      ;
+; -2.446 ; memory~17  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 3.482      ;
+; -2.444 ; memory~43  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 3.483      ;
+; -2.441 ; memory~72  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.006     ; 3.471      ;
+; -2.441 ; memory~72  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.006     ; 3.471      ;
+; -2.439 ; memory~72  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.006     ; 3.469      ;
+; -2.438 ; memory~72  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.006     ; 3.468      ;
+; -2.436 ; memory~43  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 3.475      ;
+; -2.430 ; memory~43  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 3.469      ;
+; -2.424 ; memory~17  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 3.460      ;
+; -2.420 ; memory~17  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 3.456      ;
+; -2.404 ; memory~11  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.001     ; 3.439      ;
+; -2.404 ; memory~11  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.001     ; 3.439      ;
+; -2.403 ; memory~11  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.001     ; 3.438      ;
+; -2.398 ; memory~59  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 3.437      ;
+; -2.398 ; memory~59  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 3.437      ;
+; -2.398 ; memory~25  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.009     ; 3.425      ;
+; -2.397 ; memory~59  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 3.436      ;
+; -2.395 ; memory~25  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.009     ; 3.422      ;
+; -2.391 ; memory~11  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.001     ; 3.426      ;
+; -2.385 ; memory~59  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 3.424      ;
+; -2.382 ; memory~72  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.006     ; 3.412      ;
+; -2.381 ; memory~72  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.006     ; 3.411      ;
+; -2.381 ; memory~72  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.006     ; 3.411      ;
+; -2.379 ; memory~11  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.001     ; 3.414      ;
+; -2.373 ; memory~59  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 3.412      ;
+; -2.373 ; memory~25  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.009     ; 3.400      ;
+; -2.371 ; memory~34  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.409      ;
+; -2.371 ; memory~11  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.001     ; 3.406      ;
+; -2.370 ; memory~34  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.408      ;
+; -2.369 ; memory~25  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.009     ; 3.396      ;
+; -2.369 ; memory~26  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.009     ; 3.396      ;
+; -2.368 ; memory~26  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.009     ; 3.395      ;
+; -2.367 ; memory~34  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.405      ;
+; -2.365 ; memory~97  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.004     ; 3.397      ;
+; -2.365 ; memory~59  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 3.404      ;
+; -2.365 ; memory~11  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.001     ; 3.400      ;
+; -2.365 ; memory~26  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.009     ; 3.392      ;
+; -2.362 ; memory~97  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.004     ; 3.394      ;
+; -2.359 ; memory~59  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 3.398      ;
+; -2.340 ; memory~97  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.004     ; 3.372      ;
+; -2.336 ; memory~97  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.004     ; 3.368      ;
+; -2.321 ; memory~1   ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 3.357      ;
+; -2.318 ; memory~1   ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 3.354      ;
+; -2.315 ; memory~64  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.006     ; 3.345      ;
+; -2.315 ; memory~64  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.006     ; 3.345      ;
+; -2.313 ; memory~64  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.006     ; 3.343      ;
+; -2.312 ; memory~64  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.006     ; 3.342      ;
+; -2.296 ; memory~1   ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 3.332      ;
+; -2.292 ; memory~1   ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 3.328      ;
+; -2.279 ; memory~57  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.009     ; 3.306      ;
+; -2.276 ; memory~57  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.009     ; 3.303      ;
+; -2.256 ; memory~64  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.006     ; 3.286      ;
+; -2.255 ; memory~64  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.006     ; 3.285      ;
+; -2.255 ; memory~64  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.006     ; 3.285      ;
+; -2.254 ; memory~57  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.009     ; 3.281      ;
+; -2.250 ; memory~98  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.004     ; 3.282      ;
+; -2.250 ; memory~57  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.009     ; 3.277      ;
+; -2.249 ; memory~98  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.004     ; 3.281      ;
+; -2.246 ; memory~98  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.004     ; 3.278      ;
+; -2.224 ; memory~90  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.005     ; 3.255      ;
+; -2.223 ; memory~90  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.005     ; 3.254      ;
+; -2.220 ; memory~90  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.005     ; 3.251      ;
+; -2.215 ; memory~81  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.007     ; 3.244      ;
+; -2.212 ; memory~81  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.007     ; 3.241      ;
+; -2.205 ; memory~35  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.243      ;
+; -2.205 ; memory~35  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.243      ;
+; -2.204 ; memory~35  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.242      ;
+; -2.200 ; memory~50  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.238      ;
+; -2.199 ; memory~50  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.237      ;
+; -2.197 ; memory~34  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.235      ;
+; -2.196 ; memory~50  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.234      ;
+; -2.195 ; memory~34  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.233      ;
+; -2.195 ; memory~26  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.009     ; 3.222      ;
+; -2.193 ; memory~26  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.009     ; 3.220      ;
+; -2.192 ; memory~35  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.230      ;
+; -2.190 ; memory~81  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.007     ; 3.219      ;
+; -2.188 ; memory~0   ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 3.224      ;
+; -2.188 ; memory~0   ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 3.224      ;
+; -2.187 ; memory~34  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.225      ;
+; -2.187 ; memory~34  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.225      ;
+; -2.186 ; memory~0   ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 3.222      ;
+; -2.186 ; memory~81  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.007     ; 3.215      ;
+; -2.185 ; memory~0   ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 3.221      ;
+; -2.185 ; memory~26  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.009     ; 3.212      ;
+; -2.185 ; memory~26  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.009     ; 3.212      ;
+; -2.180 ; memory~35  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.218      ;
+; -2.172 ; memory~35  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.210      ;
+; -2.166 ; memory~35  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.204      ;
+; -2.163 ; memory~18  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 3.199      ;
+; -2.162 ; memory~18  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 3.198      ;
+; -2.159 ; memory~49  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.197      ;
+; -2.159 ; memory~18  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 3.195      ;
+; -2.156 ; memory~49  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.002      ; 3.194      ;
+; -2.140 ; memory~106 ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.002     ; 3.174      ;
+; -2.139 ; memory~17  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 3.175      ;
++--------+------------+--------------+--------------+-------------+--------------+------------+------------+
+
+
++----------------------------------------------------------------------------------------------------------+
+; Slow Model Setup: 'SW[16]'                                                                               ;
++--------+--------------+------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node    ; To Node    ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+--------------+------------+--------------+-------------+--------------+------------+------------+
+; -0.655 ; writeData[1] ; memory~1   ; SW[17]       ; SW[16]      ; 1.000        ; -0.006     ; 1.685      ;
+; -0.643 ; writeData[1] ; memory~9   ; SW[17]       ; SW[16]      ; 1.000        ; -0.005     ; 1.674      ;
+; -0.642 ; writeData[1] ; memory~41  ; SW[17]       ; SW[16]      ; 1.000        ; -0.005     ; 1.673      ;
+; -0.631 ; writeData[3] ; memory~27  ; SW[17]       ; SW[16]      ; 1.000        ; -0.004     ; 1.663      ;
+; -0.621 ; writeData[1] ; memory~33  ; SW[17]       ; SW[16]      ; 1.000        ; -0.008     ; 1.649      ;
+; -0.617 ; writeData[0] ; memory~32  ; SW[17]       ; SW[16]      ; 1.000        ; -0.008     ; 1.645      ;
+; -0.617 ; writeData[1] ; memory~73  ; SW[17]       ; SW[16]      ; 1.000        ; 0.010      ; 1.663      ;
+; -0.614 ; writeData[1] ; memory~121 ; SW[17]       ; SW[16]      ; 1.000        ; 0.010      ; 1.660      ;
+; -0.613 ; writeData[0] ; memory~24  ; SW[17]       ; SW[16]      ; 1.000        ; -0.004     ; 1.645      ;
+; -0.607 ; writeData[3] ; memory~35  ; SW[17]       ; SW[16]      ; 1.000        ; -0.008     ; 1.635      ;
+; -0.607 ; writeData[3] ; memory~51  ; SW[17]       ; SW[16]      ; 1.000        ; -0.008     ; 1.635      ;
+; -0.505 ; writeData[2] ; memory~50  ; SW[17]       ; SW[16]      ; 1.000        ; -0.008     ; 1.533      ;
+; -0.501 ; writeData[2] ; memory~34  ; SW[17]       ; SW[16]      ; 1.000        ; -0.008     ; 1.529      ;
+; -0.491 ; writeData[0] ; memory~16  ; SW[17]       ; SW[16]      ; 1.000        ; -0.003     ; 1.524      ;
+; -0.486 ; writeData[0] ; memory~56  ; SW[17]       ; SW[16]      ; 1.000        ; -0.009     ; 1.513      ;
+; -0.485 ; writeData[1] ; memory~17  ; SW[17]       ; SW[16]      ; 1.000        ; -0.006     ; 1.515      ;
+; -0.425 ; writeData[2] ; memory~2   ; SW[17]       ; SW[16]      ; 1.000        ; -0.006     ; 1.455      ;
+; -0.423 ; writeData[2] ; memory~18  ; SW[17]       ; SW[16]      ; 1.000        ; -0.006     ; 1.453      ;
+; -0.405 ; writeData[0] ; memory~40  ; SW[17]       ; SW[16]      ; 1.000        ; -0.005     ; 1.436      ;
+; -0.404 ; writeData[2] ; memory~42  ; SW[17]       ; SW[16]      ; 1.000        ; -0.005     ; 1.435      ;
+; -0.402 ; writeData[0] ; memory~8   ; SW[17]       ; SW[16]      ; 1.000        ; -0.005     ; 1.433      ;
+; -0.402 ; writeData[2] ; memory~10  ; SW[17]       ; SW[16]      ; 1.000        ; -0.005     ; 1.433      ;
+; -0.382 ; writeData[1] ; memory~81  ; SW[17]       ; SW[16]      ; 1.000        ; 0.001      ; 1.419      ;
+; -0.380 ; writeData[3] ; memory~3   ; SW[17]       ; SW[16]      ; 1.000        ; -0.006     ; 1.410      ;
+; -0.375 ; writeData[3] ; memory~75  ; SW[17]       ; SW[16]      ; 1.000        ; 0.000      ; 1.411      ;
+; -0.372 ; writeData[3] ; memory~67  ; SW[17]       ; SW[16]      ; 1.000        ; 0.000      ; 1.408      ;
+; -0.366 ; writeData[2] ; memory~74  ; SW[17]       ; SW[16]      ; 1.000        ; 0.000      ; 1.402      ;
+; -0.364 ; writeData[2] ; memory~66  ; SW[17]       ; SW[16]      ; 1.000        ; 0.000      ; 1.400      ;
+; -0.364 ; writeData[3] ; memory~99  ; SW[17]       ; SW[16]      ; 1.000        ; -0.002     ; 1.398      ;
+; -0.360 ; writeData[3] ; memory~115 ; SW[17]       ; SW[16]      ; 1.000        ; -0.002     ; 1.394      ;
+; -0.354 ; writeData[3] ; memory~123 ; SW[17]       ; SW[16]      ; 1.000        ; -0.004     ; 1.386      ;
+; -0.352 ; writeData[0] ; memory~72  ; SW[17]       ; SW[16]      ; 1.000        ; 0.000      ; 1.388      ;
+; -0.350 ; writeData[0] ; memory~64  ; SW[17]       ; SW[16]      ; 1.000        ; 0.000      ; 1.386      ;
+; -0.350 ; writeData[3] ; memory~107 ; SW[17]       ; SW[16]      ; 1.000        ; -0.004     ; 1.382      ;
+; -0.348 ; writeData[3] ; memory~19  ; SW[17]       ; SW[16]      ; 1.000        ; -0.003     ; 1.381      ;
+; -0.342 ; writeData[1] ; memory~113 ; SW[17]       ; SW[16]      ; 1.000        ; 0.002      ; 1.380      ;
+; -0.340 ; writeData[1] ; memory~65  ; SW[17]       ; SW[16]      ; 1.000        ; 0.002      ; 1.378      ;
+; -0.338 ; writeData[2] ; memory~82  ; SW[17]       ; SW[16]      ; 1.000        ; 0.001      ; 1.375      ;
+; -0.334 ; writeData[2] ; memory~122 ; SW[17]       ; SW[16]      ; 1.000        ; -0.004     ; 1.366      ;
+; -0.332 ; writeData[2] ; memory~106 ; SW[17]       ; SW[16]      ; 1.000        ; -0.004     ; 1.364      ;
+; -0.321 ; writeData[0] ; memory~80  ; SW[17]       ; SW[16]      ; 1.000        ; 0.001      ; 1.358      ;
+; -0.297 ; writeData[0] ; memory~112 ; SW[17]       ; SW[16]      ; 1.000        ; -0.002     ; 1.331      ;
+; -0.297 ; writeData[0] ; memory~96  ; SW[17]       ; SW[16]      ; 1.000        ; -0.002     ; 1.331      ;
+; -0.268 ; writeData[0] ; memory~48  ; SW[17]       ; SW[16]      ; 1.000        ; -0.008     ; 1.296      ;
+; -0.264 ; writeData[1] ; memory~105 ; SW[17]       ; SW[16]      ; 1.000        ; 0.009      ; 1.309      ;
+; -0.261 ; writeData[1] ; memory~89  ; SW[17]       ; SW[16]      ; 1.000        ; 0.009      ; 1.306      ;
+; -0.252 ; writeData[0] ; memory~0   ; SW[17]       ; SW[16]      ; 1.000        ; -0.006     ; 1.282      ;
+; -0.251 ; writeData[1] ; memory~49  ; SW[17]       ; SW[16]      ; 1.000        ; -0.008     ; 1.279      ;
+; -0.249 ; writeData[3] ; memory~11  ; SW[17]       ; SW[16]      ; 1.000        ; -0.005     ; 1.280      ;
+; -0.241 ; writeData[2] ; memory~58  ; SW[17]       ; SW[16]      ; 1.000        ; 0.003      ; 1.280      ;
+; -0.240 ; writeData[2] ; memory~26  ; SW[17]       ; SW[16]      ; 1.000        ; 0.003      ; 1.279      ;
+; -0.225 ; writeData[3] ; memory~83  ; SW[17]       ; SW[16]      ; 1.000        ; 0.001      ; 1.262      ;
+; -0.213 ; writeData[2] ; memory~114 ; SW[17]       ; SW[16]      ; 1.000        ; 0.002      ; 1.251      ;
+; -0.206 ; writeData[0] ; memory~104 ; SW[17]       ; SW[16]      ; 1.000        ; -0.004     ; 1.238      ;
+; -0.203 ; writeData[0] ; memory~120 ; SW[17]       ; SW[16]      ; 1.000        ; -0.004     ; 1.235      ;
+; -0.198 ; writeData[3] ; memory~59  ; SW[17]       ; SW[16]      ; 1.000        ; -0.009     ; 1.225      ;
+; -0.195 ; writeData[3] ; memory~43  ; SW[17]       ; SW[16]      ; 1.000        ; -0.009     ; 1.222      ;
+; -0.163 ; writeData[1] ; memory~97  ; SW[17]       ; SW[16]      ; 1.000        ; -0.002     ; 1.197      ;
+; 0.029  ; writeData[1] ; memory~25  ; SW[17]       ; SW[16]      ; 1.000        ; 0.003      ; 1.010      ;
+; 0.032  ; writeData[1] ; memory~57  ; SW[17]       ; SW[16]      ; 1.000        ; 0.003      ; 1.007      ;
+; 0.033  ; writeData[2] ; memory~98  ; SW[17]       ; SW[16]      ; 1.000        ; -0.002     ; 1.001      ;
+; 0.098  ; writeData[3] ; memory~91  ; SW[17]       ; SW[16]      ; 1.000        ; -0.001     ; 0.937      ;
+; 0.238  ; writeData[0] ; memory~88  ; SW[17]       ; SW[16]      ; 1.000        ; -0.001     ; 0.797      ;
+; 0.238  ; writeData[2] ; memory~90  ; SW[17]       ; SW[16]      ; 1.000        ; -0.001     ; 0.797      ;
++--------+--------------+------------+--------------+-------------+--------------+------------+------------+
+
+
++---------------------------------------------------------------------------------------------------------+
+; Slow Model Hold: 'SW[16]'                                                                               ;
++-------+--------------+------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node    ; To Node    ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+--------------+------------+--------------+-------------+--------------+------------+------------+
+; 0.532 ; writeData[0] ; memory~88  ; SW[17]       ; SW[16]      ; 0.000        ; -0.001     ; 0.797      ;
+; 0.532 ; writeData[2] ; memory~90  ; SW[17]       ; SW[16]      ; 0.000        ; -0.001     ; 0.797      ;
+; 0.672 ; writeData[3] ; memory~91  ; SW[17]       ; SW[16]      ; 0.000        ; -0.001     ; 0.937      ;
+; 0.737 ; writeData[2] ; memory~98  ; SW[17]       ; SW[16]      ; 0.000        ; -0.002     ; 1.001      ;
+; 0.738 ; writeData[1] ; memory~57  ; SW[17]       ; SW[16]      ; 0.000        ; 0.003      ; 1.007      ;
+; 0.741 ; writeData[1] ; memory~25  ; SW[17]       ; SW[16]      ; 0.000        ; 0.003      ; 1.010      ;
+; 0.933 ; writeData[1] ; memory~97  ; SW[17]       ; SW[16]      ; 0.000        ; -0.002     ; 1.197      ;
+; 0.965 ; writeData[3] ; memory~43  ; SW[17]       ; SW[16]      ; 0.000        ; -0.009     ; 1.222      ;
+; 0.968 ; writeData[3] ; memory~59  ; SW[17]       ; SW[16]      ; 0.000        ; -0.009     ; 1.225      ;
+; 0.973 ; writeData[0] ; memory~120 ; SW[17]       ; SW[16]      ; 0.000        ; -0.004     ; 1.235      ;
+; 0.976 ; writeData[0] ; memory~104 ; SW[17]       ; SW[16]      ; 0.000        ; -0.004     ; 1.238      ;
+; 0.983 ; writeData[2] ; memory~114 ; SW[17]       ; SW[16]      ; 0.000        ; 0.002      ; 1.251      ;
+; 0.995 ; writeData[3] ; memory~83  ; SW[17]       ; SW[16]      ; 0.000        ; 0.001      ; 1.262      ;
+; 1.010 ; writeData[2] ; memory~26  ; SW[17]       ; SW[16]      ; 0.000        ; 0.003      ; 1.279      ;
+; 1.011 ; writeData[2] ; memory~58  ; SW[17]       ; SW[16]      ; 0.000        ; 0.003      ; 1.280      ;
+; 1.019 ; writeData[3] ; memory~11  ; SW[17]       ; SW[16]      ; 0.000        ; -0.005     ; 1.280      ;
+; 1.021 ; writeData[1] ; memory~49  ; SW[17]       ; SW[16]      ; 0.000        ; -0.008     ; 1.279      ;
+; 1.022 ; writeData[0] ; memory~0   ; SW[17]       ; SW[16]      ; 0.000        ; -0.006     ; 1.282      ;
+; 1.031 ; writeData[1] ; memory~89  ; SW[17]       ; SW[16]      ; 0.000        ; 0.009      ; 1.306      ;
+; 1.034 ; writeData[1] ; memory~105 ; SW[17]       ; SW[16]      ; 0.000        ; 0.009      ; 1.309      ;
+; 1.038 ; writeData[0] ; memory~48  ; SW[17]       ; SW[16]      ; 0.000        ; -0.008     ; 1.296      ;
+; 1.067 ; writeData[0] ; memory~112 ; SW[17]       ; SW[16]      ; 0.000        ; -0.002     ; 1.331      ;
+; 1.067 ; writeData[0] ; memory~96  ; SW[17]       ; SW[16]      ; 0.000        ; -0.002     ; 1.331      ;
+; 1.091 ; writeData[0] ; memory~80  ; SW[17]       ; SW[16]      ; 0.000        ; 0.001      ; 1.358      ;
+; 1.102 ; writeData[2] ; memory~106 ; SW[17]       ; SW[16]      ; 0.000        ; -0.004     ; 1.364      ;
+; 1.104 ; writeData[2] ; memory~122 ; SW[17]       ; SW[16]      ; 0.000        ; -0.004     ; 1.366      ;
+; 1.108 ; writeData[2] ; memory~82  ; SW[17]       ; SW[16]      ; 0.000        ; 0.001      ; 1.375      ;
+; 1.110 ; writeData[1] ; memory~65  ; SW[17]       ; SW[16]      ; 0.000        ; 0.002      ; 1.378      ;
+; 1.112 ; writeData[1] ; memory~113 ; SW[17]       ; SW[16]      ; 0.000        ; 0.002      ; 1.380      ;
+; 1.118 ; writeData[3] ; memory~19  ; SW[17]       ; SW[16]      ; 0.000        ; -0.003     ; 1.381      ;
+; 1.120 ; writeData[0] ; memory~64  ; SW[17]       ; SW[16]      ; 0.000        ; 0.000      ; 1.386      ;
+; 1.120 ; writeData[3] ; memory~107 ; SW[17]       ; SW[16]      ; 0.000        ; -0.004     ; 1.382      ;
+; 1.122 ; writeData[0] ; memory~72  ; SW[17]       ; SW[16]      ; 0.000        ; 0.000      ; 1.388      ;
+; 1.124 ; writeData[3] ; memory~123 ; SW[17]       ; SW[16]      ; 0.000        ; -0.004     ; 1.386      ;
+; 1.130 ; writeData[3] ; memory~115 ; SW[17]       ; SW[16]      ; 0.000        ; -0.002     ; 1.394      ;
+; 1.134 ; writeData[2] ; memory~66  ; SW[17]       ; SW[16]      ; 0.000        ; 0.000      ; 1.400      ;
+; 1.134 ; writeData[3] ; memory~99  ; SW[17]       ; SW[16]      ; 0.000        ; -0.002     ; 1.398      ;
+; 1.136 ; writeData[2] ; memory~74  ; SW[17]       ; SW[16]      ; 0.000        ; 0.000      ; 1.402      ;
+; 1.142 ; writeData[3] ; memory~67  ; SW[17]       ; SW[16]      ; 0.000        ; 0.000      ; 1.408      ;
+; 1.145 ; writeData[3] ; memory~75  ; SW[17]       ; SW[16]      ; 0.000        ; 0.000      ; 1.411      ;
+; 1.150 ; writeData[3] ; memory~3   ; SW[17]       ; SW[16]      ; 0.000        ; -0.006     ; 1.410      ;
+; 1.152 ; writeData[1] ; memory~81  ; SW[17]       ; SW[16]      ; 0.000        ; 0.001      ; 1.419      ;
+; 1.172 ; writeData[0] ; memory~8   ; SW[17]       ; SW[16]      ; 0.000        ; -0.005     ; 1.433      ;
+; 1.172 ; writeData[2] ; memory~10  ; SW[17]       ; SW[16]      ; 0.000        ; -0.005     ; 1.433      ;
+; 1.174 ; writeData[2] ; memory~42  ; SW[17]       ; SW[16]      ; 0.000        ; -0.005     ; 1.435      ;
+; 1.175 ; writeData[0] ; memory~40  ; SW[17]       ; SW[16]      ; 0.000        ; -0.005     ; 1.436      ;
+; 1.193 ; writeData[2] ; memory~18  ; SW[17]       ; SW[16]      ; 0.000        ; -0.006     ; 1.453      ;
+; 1.195 ; writeData[2] ; memory~2   ; SW[17]       ; SW[16]      ; 0.000        ; -0.006     ; 1.455      ;
+; 1.255 ; writeData[1] ; memory~17  ; SW[17]       ; SW[16]      ; 0.000        ; -0.006     ; 1.515      ;
+; 1.256 ; writeData[0] ; memory~56  ; SW[17]       ; SW[16]      ; 0.000        ; -0.009     ; 1.513      ;
+; 1.261 ; writeData[0] ; memory~16  ; SW[17]       ; SW[16]      ; 0.000        ; -0.003     ; 1.524      ;
+; 1.271 ; writeData[2] ; memory~34  ; SW[17]       ; SW[16]      ; 0.000        ; -0.008     ; 1.529      ;
+; 1.275 ; writeData[2] ; memory~50  ; SW[17]       ; SW[16]      ; 0.000        ; -0.008     ; 1.533      ;
+; 1.377 ; writeData[3] ; memory~35  ; SW[17]       ; SW[16]      ; 0.000        ; -0.008     ; 1.635      ;
+; 1.377 ; writeData[3] ; memory~51  ; SW[17]       ; SW[16]      ; 0.000        ; -0.008     ; 1.635      ;
+; 1.383 ; writeData[0] ; memory~24  ; SW[17]       ; SW[16]      ; 0.000        ; -0.004     ; 1.645      ;
+; 1.384 ; writeData[1] ; memory~121 ; SW[17]       ; SW[16]      ; 0.000        ; 0.010      ; 1.660      ;
+; 1.387 ; writeData[0] ; memory~32  ; SW[17]       ; SW[16]      ; 0.000        ; -0.008     ; 1.645      ;
+; 1.387 ; writeData[1] ; memory~73  ; SW[17]       ; SW[16]      ; 0.000        ; 0.010      ; 1.663      ;
+; 1.391 ; writeData[1] ; memory~33  ; SW[17]       ; SW[16]      ; 0.000        ; -0.008     ; 1.649      ;
+; 1.401 ; writeData[3] ; memory~27  ; SW[17]       ; SW[16]      ; 0.000        ; -0.004     ; 1.663      ;
+; 1.412 ; writeData[1] ; memory~41  ; SW[17]       ; SW[16]      ; 0.000        ; -0.005     ; 1.673      ;
+; 1.413 ; writeData[1] ; memory~9   ; SW[17]       ; SW[16]      ; 0.000        ; -0.005     ; 1.674      ;
+; 1.425 ; writeData[1] ; memory~1   ; SW[17]       ; SW[16]      ; 0.000        ; -0.006     ; 1.685      ;
++-------+--------------+------------+--------------+-------------+--------------+------------+------------+
+
+
++---------------------------------------------------------------------------------------------------------+
+; Slow Model Hold: 'SW[14]'                                                                               ;
++-------+------------+--------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node  ; To Node      ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+------------+--------------+--------------+-------------+--------------+------------+------------+
+; 1.661 ; memory~40  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.926      ;
+; 1.661 ; memory~40  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.926      ;
+; 1.662 ; memory~40  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.927      ;
+; 1.718 ; memory~40  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.983      ;
+; 1.719 ; memory~40  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.984      ;
+; 1.721 ; memory~40  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.986      ;
+; 1.721 ; memory~40  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.986      ;
+; 1.825 ; memory~41  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 2.090      ;
+; 1.826 ; memory~41  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 2.091      ;
+; 1.827 ; memory~41  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 2.092      ;
+; 1.862 ; memory~121 ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.016     ; 2.112      ;
+; 1.863 ; memory~121 ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.016     ; 2.113      ;
+; 1.864 ; memory~121 ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.016     ; 2.114      ;
+; 1.912 ; memory~74  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 2.172      ;
+; 1.912 ; memory~74  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 2.172      ;
+; 1.920 ; memory~74  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 2.180      ;
+; 1.922 ; memory~74  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 2.182      ;
+; 1.977 ; memory~113 ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.008     ; 2.235      ;
+; 1.978 ; memory~113 ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.008     ; 2.236      ;
+; 1.979 ; memory~113 ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.008     ; 2.237      ;
+; 2.005 ; memory~24  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.269      ;
+; 2.005 ; memory~24  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.269      ;
+; 2.006 ; memory~24  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.270      ;
+; 2.013 ; memory~27  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.277      ;
+; 2.019 ; memory~27  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.283      ;
+; 2.027 ; memory~27  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.291      ;
+; 2.039 ; memory~27  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.303      ;
+; 2.051 ; memory~27  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.315      ;
+; 2.052 ; memory~27  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.316      ;
+; 2.052 ; memory~27  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.316      ;
+; 2.062 ; memory~24  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.326      ;
+; 2.063 ; memory~24  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.327      ;
+; 2.065 ; memory~24  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.329      ;
+; 2.065 ; memory~24  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.329      ;
+; 2.071 ; memory~42  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 2.336      ;
+; 2.071 ; memory~42  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 2.336      ;
+; 2.079 ; memory~42  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 2.344      ;
+; 2.081 ; memory~42  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 2.346      ;
+; 2.092 ; memory~74  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 2.352      ;
+; 2.095 ; memory~74  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 2.355      ;
+; 2.096 ; memory~74  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 2.356      ;
+; 2.108 ; memory~41  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 2.373      ;
+; 2.112 ; memory~41  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 2.377      ;
+; 2.134 ; memory~41  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 2.399      ;
+; 2.137 ; memory~41  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 2.402      ;
+; 2.138 ; memory~107 ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.402      ;
+; 2.144 ; memory~107 ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.408      ;
+; 2.145 ; memory~121 ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.016     ; 2.395      ;
+; 2.149 ; memory~121 ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.016     ; 2.399      ;
+; 2.152 ; memory~107 ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.416      ;
+; 2.164 ; memory~107 ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.428      ;
+; 2.171 ; memory~121 ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.016     ; 2.421      ;
+; 2.174 ; memory~121 ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.016     ; 2.424      ;
+; 2.176 ; memory~107 ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.440      ;
+; 2.177 ; memory~107 ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.441      ;
+; 2.177 ; memory~107 ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.002     ; 2.441      ;
+; 2.179 ; memory~33  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.002      ; 2.447      ;
+; 2.180 ; memory~33  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.002      ; 2.448      ;
+; 2.180 ; memory~80  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 2.439      ;
+; 2.180 ; memory~80  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 2.439      ;
+; 2.181 ; memory~33  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.002      ; 2.449      ;
+; 2.181 ; memory~80  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 2.440      ;
+; 2.217 ; memory~9   ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 2.482      ;
+; 2.218 ; memory~9   ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 2.483      ;
+; 2.219 ; memory~9   ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 2.484      ;
+; 2.237 ; memory~80  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 2.496      ;
+; 2.238 ; memory~80  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 2.497      ;
+; 2.240 ; memory~80  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 2.499      ;
+; 2.240 ; memory~80  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 2.499      ;
+; 2.251 ; memory~42  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 2.516      ;
+; 2.253 ; memory~73  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.016     ; 2.503      ;
+; 2.253 ; memory~82  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 2.512      ;
+; 2.253 ; memory~82  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 2.512      ;
+; 2.254 ; memory~73  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.016     ; 2.504      ;
+; 2.254 ; memory~42  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 2.519      ;
+; 2.255 ; memory~73  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.016     ; 2.505      ;
+; 2.255 ; memory~42  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 2.520      ;
+; 2.260 ; memory~113 ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.008     ; 2.518      ;
+; 2.261 ; memory~82  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 2.520      ;
+; 2.263 ; memory~82  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 2.522      ;
+; 2.264 ; memory~113 ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.008     ; 2.522      ;
+; 2.286 ; memory~113 ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.008     ; 2.544      ;
+; 2.289 ; memory~113 ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.008     ; 2.547      ;
+; 2.304 ; memory~66  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 2.564      ;
+; 2.304 ; memory~66  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 2.564      ;
+; 2.312 ; memory~66  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 2.572      ;
+; 2.312 ; memory~114 ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.008     ; 2.570      ;
+; 2.312 ; memory~114 ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.008     ; 2.570      ;
+; 2.314 ; memory~66  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 2.574      ;
+; 2.320 ; memory~114 ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.008     ; 2.578      ;
+; 2.322 ; memory~114 ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.008     ; 2.580      ;
+; 2.328 ; memory~67  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 2.588      ;
+; 2.334 ; memory~67  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 2.594      ;
+; 2.342 ; memory~67  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 2.602      ;
+; 2.354 ; memory~67  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 2.614      ;
+; 2.366 ; memory~67  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 2.626      ;
+; 2.367 ; memory~65  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.008     ; 2.625      ;
+; 2.367 ; memory~67  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 2.627      ;
+; 2.367 ; memory~67  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 2.627      ;
+; 2.368 ; memory~65  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.008     ; 2.626      ;
++-------+------------+--------------+--------------+-------------+--------------+------------+------------+
+
+
++----------------------------------------------------------------------------------------------+
+; Slow Model Minimum Pulse Width: 'SW[16]'                                                     ;
++--------+--------------+----------------+------------------+--------+------------+------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock  ; Clock Edge ; Target     ;
++--------+--------------+----------------+------------------+--------+------------+------------+
+; -1.380 ; 1.000        ; 2.380          ; Port Rate        ; SW[16] ; Rise       ; SW[16]     ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~0   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~0   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~1   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~1   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~10  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~10  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~104 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~104 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~105 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~105 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~106 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~106 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~107 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~107 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~11  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~11  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~112 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~112 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~113 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~113 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~114 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~114 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~115 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~115 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~120 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~120 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~121 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~121 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~122 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~122 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~123 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~123 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~16  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~16  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~17  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~17  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~18  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~18  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~19  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~19  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~2   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~2   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~24  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~24  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~25  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~25  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~26  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~26  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~27  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~27  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~3   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~3   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~32  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~32  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~33  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~33  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~34  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~34  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~35  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~35  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~40  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~40  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~41  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~41  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~42  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~42  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~43  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~43  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~48  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~48  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~49  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~49  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~50  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~50  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~51  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~51  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~56  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~56  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~57  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~57  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~58  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~58  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~59  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~59  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~64  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~64  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~65  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~65  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~66  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~66  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~67  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~67  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~72  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~72  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~73  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~73  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~74  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~74  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~75  ;
++--------+--------------+----------------+------------------+--------+------------+------------+
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Slow Model Minimum Pulse Width: 'SW[14]'                                                                  ;
++--------+--------------+----------------+------------------+--------+------------+-------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock  ; Clock Edge ; Target                  ;
++--------+--------------+----------------+------------------+--------+------------+-------------------------+
+; -1.380 ; 1.000        ; 2.380          ; Port Rate        ; SW[14] ; Rise       ; SW[14]                  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[0]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[0]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[1]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[1]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[2]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[2]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[3]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[3]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[4]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[4]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[5]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[5]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[6]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[6]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[0]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[0]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[1]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[1]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[2]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[2]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[3]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[3]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[4]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[4]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[5]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[5]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[6]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[6]~reg0            ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[0]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[0]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[1]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[1]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[2]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[2]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[3]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[3]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[4]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[4]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[5]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[5]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[6]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[6]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[0]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[0]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[1]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[1]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[2]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[2]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[3]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[3]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[4]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[4]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[5]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[5]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[6]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[6]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; SW[14]|combout          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; SW[14]|combout          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; SW[14]~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; SW[14]~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; SW[14]~clkctrl|outclk   ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; SW[14]~clkctrl|outclk   ;
++--------+--------------+----------------+------------------+--------+------------+-------------------------+
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Slow Model Minimum Pulse Width: 'SW[17]'                                                                  ;
++--------+--------------+----------------+------------------+--------+------------+-------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock  ; Clock Edge ; Target                  ;
++--------+--------------+----------------+------------------+--------+------------+-------------------------+
+; -1.380 ; 1.000        ; 2.380          ; Port Rate        ; SW[17] ; Rise       ; SW[17]                  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[17] ; Rise       ; writeData[0]            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[17] ; Rise       ; writeData[0]            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[17] ; Rise       ; writeData[1]            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[17] ; Rise       ; writeData[1]            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[17] ; Rise       ; writeData[2]            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[17] ; Rise       ; writeData[2]            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[17] ; Rise       ; writeData[3]            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[17] ; Rise       ; writeData[3]            ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[17] ; Rise       ; SW[17]|combout          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[17] ; Rise       ; SW[17]|combout          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[17] ; Rise       ; SW[17]~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[17] ; Rise       ; SW[17]~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[17] ; Rise       ; SW[17]~clkctrl|outclk   ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[17] ; Rise       ; SW[17]~clkctrl|outclk   ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[17] ; Rise       ; writeData[0]|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[17] ; Rise       ; writeData[0]|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[17] ; Rise       ; writeData[1]|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[17] ; Rise       ; writeData[1]|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[17] ; Rise       ; writeData[2]|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[17] ; Rise       ; writeData[2]|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[17] ; Rise       ; writeData[3]|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[17] ; Rise       ; writeData[3]|clk        ;
++--------+--------------+----------------+------------------+--------+------------+-------------------------+
+
+
++-----------------------------------------------------------------------+
+; Setup Times                                                           ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; SW[*]     ; SW[14]     ; 6.891 ; 6.891 ; Rise       ; SW[14]          ;
+;  SW[0]    ; SW[14]     ; 6.848 ; 6.848 ; Rise       ; SW[14]          ;
+;  SW[1]    ; SW[14]     ; 6.891 ; 6.891 ; Rise       ; SW[14]          ;
+;  SW[2]    ; SW[14]     ; 6.761 ; 6.761 ; Rise       ; SW[14]          ;
+;  SW[3]    ; SW[14]     ; 5.155 ; 5.155 ; Rise       ; SW[14]          ;
+;  SW[11]   ; SW[14]     ; 4.147 ; 4.147 ; Rise       ; SW[14]          ;
+; SW[*]     ; SW[16]     ; 6.317 ; 6.317 ; Rise       ; SW[16]          ;
+;  SW[0]    ; SW[16]     ; 6.108 ; 6.108 ; Rise       ; SW[16]          ;
+;  SW[1]    ; SW[16]     ; 6.234 ; 6.234 ; Rise       ; SW[16]          ;
+;  SW[2]    ; SW[16]     ; 6.317 ; 6.317 ; Rise       ; SW[16]          ;
+;  SW[3]    ; SW[16]     ; 5.625 ; 5.625 ; Rise       ; SW[16]          ;
+;  SW[10]   ; SW[16]     ; 6.065 ; 6.065 ; Rise       ; SW[16]          ;
+; SW[*]     ; SW[17]     ; 3.819 ; 3.819 ; Rise       ; SW[17]          ;
+;  SW[4]    ; SW[17]     ; 3.621 ; 3.621 ; Rise       ; SW[17]          ;
+;  SW[5]    ; SW[17]     ; 3.819 ; 3.819 ; Rise       ; SW[17]          ;
+;  SW[6]    ; SW[17]     ; 3.718 ; 3.718 ; Rise       ; SW[17]          ;
+;  SW[7]    ; SW[17]     ; 3.461 ; 3.461 ; Rise       ; SW[17]          ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; SW[*]     ; SW[14]     ; -3.387 ; -3.387 ; Rise       ; SW[14]          ;
+;  SW[0]    ; SW[14]     ; -4.018 ; -4.018 ; Rise       ; SW[14]          ;
+;  SW[1]    ; SW[14]     ; -4.006 ; -4.006 ; Rise       ; SW[14]          ;
+;  SW[2]    ; SW[14]     ; -3.746 ; -3.746 ; Rise       ; SW[14]          ;
+;  SW[3]    ; SW[14]     ; -3.387 ; -3.387 ; Rise       ; SW[14]          ;
+;  SW[11]   ; SW[14]     ; -3.917 ; -3.917 ; Rise       ; SW[14]          ;
+; SW[*]     ; SW[16]     ; -4.078 ; -4.078 ; Rise       ; SW[16]          ;
+;  SW[0]    ; SW[16]     ; -4.369 ; -4.369 ; Rise       ; SW[16]          ;
+;  SW[1]    ; SW[16]     ; -4.206 ; -4.206 ; Rise       ; SW[16]          ;
+;  SW[2]    ; SW[16]     ; -4.141 ; -4.141 ; Rise       ; SW[16]          ;
+;  SW[3]    ; SW[16]     ; -4.078 ; -4.078 ; Rise       ; SW[16]          ;
+;  SW[10]   ; SW[16]     ; -4.379 ; -4.379 ; Rise       ; SW[16]          ;
+; SW[*]     ; SW[17]     ; -3.231 ; -3.231 ; Rise       ; SW[17]          ;
+;  SW[4]    ; SW[17]     ; -3.391 ; -3.391 ; Rise       ; SW[17]          ;
+;  SW[5]    ; SW[17]     ; -3.589 ; -3.589 ; Rise       ; SW[17]          ;
+;  SW[6]    ; SW[17]     ; -3.488 ; -3.488 ; Rise       ; SW[17]          ;
+;  SW[7]    ; SW[17]     ; -3.231 ; -3.231 ; Rise       ; SW[17]          ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Clock to Output Times                                                 ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; HEX0[*]   ; SW[14]     ; 7.193 ; 7.193 ; Rise       ; SW[14]          ;
+;  HEX0[0]  ; SW[14]     ; 7.193 ; 7.193 ; Rise       ; SW[14]          ;
+;  HEX0[1]  ; SW[14]     ; 6.638 ; 6.638 ; Rise       ; SW[14]          ;
+;  HEX0[2]  ; SW[14]     ; 6.933 ; 6.933 ; Rise       ; SW[14]          ;
+;  HEX0[3]  ; SW[14]     ; 6.644 ; 6.644 ; Rise       ; SW[14]          ;
+;  HEX0[4]  ; SW[14]     ; 6.852 ; 6.852 ; Rise       ; SW[14]          ;
+;  HEX0[5]  ; SW[14]     ; 7.176 ; 7.176 ; Rise       ; SW[14]          ;
+;  HEX0[6]  ; SW[14]     ; 6.655 ; 6.655 ; Rise       ; SW[14]          ;
+; HEX1[*]   ; SW[14]     ; 7.128 ; 7.128 ; Rise       ; SW[14]          ;
+;  HEX1[0]  ; SW[14]     ; 6.684 ; 6.684 ; Rise       ; SW[14]          ;
+;  HEX1[1]  ; SW[14]     ; 6.652 ; 6.652 ; Rise       ; SW[14]          ;
+;  HEX1[2]  ; SW[14]     ; 6.635 ; 6.635 ; Rise       ; SW[14]          ;
+;  HEX1[3]  ; SW[14]     ; 7.128 ; 7.128 ; Rise       ; SW[14]          ;
+;  HEX1[4]  ; SW[14]     ; 6.872 ; 6.872 ; Rise       ; SW[14]          ;
+;  HEX1[5]  ; SW[14]     ; 6.889 ; 6.889 ; Rise       ; SW[14]          ;
+;  HEX1[6]  ; SW[14]     ; 6.951 ; 6.951 ; Rise       ; SW[14]          ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Minimum Clock to Output Times                                         ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; HEX0[*]   ; SW[14]     ; 6.638 ; 6.638 ; Rise       ; SW[14]          ;
+;  HEX0[0]  ; SW[14]     ; 7.193 ; 7.193 ; Rise       ; SW[14]          ;
+;  HEX0[1]  ; SW[14]     ; 6.638 ; 6.638 ; Rise       ; SW[14]          ;
+;  HEX0[2]  ; SW[14]     ; 6.933 ; 6.933 ; Rise       ; SW[14]          ;
+;  HEX0[3]  ; SW[14]     ; 6.644 ; 6.644 ; Rise       ; SW[14]          ;
+;  HEX0[4]  ; SW[14]     ; 6.852 ; 6.852 ; Rise       ; SW[14]          ;
+;  HEX0[5]  ; SW[14]     ; 7.176 ; 7.176 ; Rise       ; SW[14]          ;
+;  HEX0[6]  ; SW[14]     ; 6.655 ; 6.655 ; Rise       ; SW[14]          ;
+; HEX1[*]   ; SW[14]     ; 6.635 ; 6.635 ; Rise       ; SW[14]          ;
+;  HEX1[0]  ; SW[14]     ; 6.684 ; 6.684 ; Rise       ; SW[14]          ;
+;  HEX1[1]  ; SW[14]     ; 6.652 ; 6.652 ; Rise       ; SW[14]          ;
+;  HEX1[2]  ; SW[14]     ; 6.635 ; 6.635 ; Rise       ; SW[14]          ;
+;  HEX1[3]  ; SW[14]     ; 7.128 ; 7.128 ; Rise       ; SW[14]          ;
+;  HEX1[4]  ; SW[14]     ; 6.872 ; 6.872 ; Rise       ; SW[14]          ;
+;  HEX1[5]  ; SW[14]     ; 6.889 ; 6.889 ; Rise       ; SW[14]          ;
+;  HEX1[6]  ; SW[14]     ; 6.951 ; 6.951 ; Rise       ; SW[14]          ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++---------------------------------+
+; Fast Model Setup Summary        ;
++--------+--------+---------------+
+; Clock  ; Slack  ; End Point TNS ;
++--------+--------+---------------+
+; SW[14] ; -0.534 ; -3.681        ;
+; SW[16] ; 0.202  ; 0.000         ;
++--------+--------+---------------+
+
+
++--------------------------------+
+; Fast Model Hold Summary        ;
++--------+-------+---------------+
+; Clock  ; Slack ; End Point TNS ;
++--------+-------+---------------+
+; SW[16] ; 0.243 ; 0.000         ;
+; SW[14] ; 0.740 ; 0.000         ;
++--------+-------+---------------+
+
+
+-------------------------------
+; Fast Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Fast Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
++----------------------------------------+
+; Fast Model Minimum Pulse Width Summary ;
++--------+--------+----------------------+
+; Clock  ; Slack  ; End Point TNS        ;
++--------+--------+----------------------+
+; SW[16] ; -1.380 ; -65.380              ;
+; SW[14] ; -1.380 ; -15.380              ;
+; SW[17] ; -1.380 ; -5.380               ;
++--------+--------+----------------------+
+
+
++----------------------------------------------------------------------------------------------------------+
+; Fast Model Setup: 'SW[14]'                                                                               ;
++--------+------------+--------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node  ; To Node      ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------+--------------+--------------+-------------+--------------+------------+------------+
+; -0.534 ; memory~72  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.005     ; 1.561      ;
+; -0.534 ; memory~72  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.005     ; 1.561      ;
+; -0.532 ; memory~72  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.005     ; 1.559      ;
+; -0.531 ; memory~72  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.005     ; 1.558      ;
+; -0.519 ; memory~43  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.004      ; 1.555      ;
+; -0.518 ; memory~43  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.004      ; 1.554      ;
+; -0.515 ; memory~43  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.004      ; 1.551      ;
+; -0.513 ; memory~43  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.004      ; 1.549      ;
+; -0.513 ; memory~43  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.004      ; 1.549      ;
+; -0.512 ; memory~64  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.005     ; 1.539      ;
+; -0.512 ; memory~64  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.005     ; 1.539      ;
+; -0.510 ; memory~17  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.001      ; 1.543      ;
+; -0.510 ; memory~17  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.001      ; 1.543      ;
+; -0.510 ; memory~64  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.005     ; 1.537      ;
+; -0.509 ; memory~64  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.005     ; 1.536      ;
+; -0.506 ; memory~43  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.004      ; 1.542      ;
+; -0.506 ; memory~43  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.004      ; 1.542      ;
+; -0.506 ; memory~17  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.001      ; 1.539      ;
+; -0.505 ; memory~17  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.001      ; 1.538      ;
+; -0.504 ; memory~25  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.008     ; 1.528      ;
+; -0.504 ; memory~25  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.008     ; 1.528      ;
+; -0.500 ; memory~25  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.008     ; 1.524      ;
+; -0.499 ; memory~25  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.008     ; 1.523      ;
+; -0.498 ; memory~97  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.002     ; 1.528      ;
+; -0.498 ; memory~97  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.002     ; 1.528      ;
+; -0.494 ; memory~11  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 1.526      ;
+; -0.494 ; memory~97  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.002     ; 1.524      ;
+; -0.493 ; memory~26  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.008     ; 1.517      ;
+; -0.493 ; memory~11  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 1.525      ;
+; -0.493 ; memory~97  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.002     ; 1.523      ;
+; -0.492 ; memory~26  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.008     ; 1.516      ;
+; -0.491 ; memory~26  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.008     ; 1.515      ;
+; -0.490 ; memory~11  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 1.522      ;
+; -0.489 ; memory~72  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.005     ; 1.516      ;
+; -0.488 ; memory~11  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 1.520      ;
+; -0.488 ; memory~11  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 1.520      ;
+; -0.487 ; memory~72  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.005     ; 1.514      ;
+; -0.486 ; memory~1   ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.001      ; 1.519      ;
+; -0.486 ; memory~1   ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.001      ; 1.519      ;
+; -0.485 ; memory~59  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.004      ; 1.521      ;
+; -0.485 ; memory~72  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.005     ; 1.512      ;
+; -0.484 ; memory~59  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.004      ; 1.520      ;
+; -0.482 ; memory~1   ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.001      ; 1.515      ;
+; -0.481 ; memory~59  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.004      ; 1.517      ;
+; -0.481 ; memory~11  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 1.513      ;
+; -0.481 ; memory~11  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.000      ; 1.513      ;
+; -0.481 ; memory~1   ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.001      ; 1.514      ;
+; -0.479 ; memory~59  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.004      ; 1.515      ;
+; -0.479 ; memory~59  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.004      ; 1.515      ;
+; -0.472 ; memory~59  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.004      ; 1.508      ;
+; -0.472 ; memory~59  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.004      ; 1.508      ;
+; -0.469 ; memory~34  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 1.504      ;
+; -0.468 ; memory~34  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 1.503      ;
+; -0.467 ; memory~34  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 1.502      ;
+; -0.467 ; memory~64  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.005     ; 1.494      ;
+; -0.466 ; memory~57  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.008     ; 1.490      ;
+; -0.466 ; memory~57  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.008     ; 1.490      ;
+; -0.465 ; memory~64  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.005     ; 1.492      ;
+; -0.463 ; memory~64  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.005     ; 1.490      ;
+; -0.462 ; memory~57  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.008     ; 1.486      ;
+; -0.461 ; memory~57  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.008     ; 1.485      ;
+; -0.430 ; memory~98  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.002     ; 1.460      ;
+; -0.429 ; memory~98  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.002     ; 1.459      ;
+; -0.428 ; memory~35  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 1.463      ;
+; -0.428 ; memory~90  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.004     ; 1.456      ;
+; -0.428 ; memory~98  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.002     ; 1.458      ;
+; -0.427 ; memory~35  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 1.462      ;
+; -0.427 ; memory~90  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.004     ; 1.455      ;
+; -0.426 ; memory~90  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.004     ; 1.454      ;
+; -0.424 ; memory~35  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 1.459      ;
+; -0.422 ; memory~35  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 1.457      ;
+; -0.422 ; memory~35  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 1.457      ;
+; -0.419 ; memory~81  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.006     ; 1.445      ;
+; -0.419 ; memory~81  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.006     ; 1.445      ;
+; -0.415 ; memory~35  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 1.450      ;
+; -0.415 ; memory~35  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 1.450      ;
+; -0.415 ; memory~81  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.006     ; 1.441      ;
+; -0.414 ; memory~81  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.006     ; 1.440      ;
+; -0.413 ; memory~26  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.008     ; 1.437      ;
+; -0.411 ; memory~26  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.008     ; 1.435      ;
+; -0.411 ; memory~50  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 1.446      ;
+; -0.410 ; memory~0   ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.001      ; 1.443      ;
+; -0.410 ; memory~0   ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.001      ; 1.443      ;
+; -0.410 ; memory~50  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 1.445      ;
+; -0.409 ; memory~50  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 1.444      ;
+; -0.408 ; memory~0   ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.001      ; 1.441      ;
+; -0.407 ; memory~0   ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.001      ; 1.440      ;
+; -0.404 ; memory~26  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.008     ; 1.428      ;
+; -0.404 ; memory~26  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.008     ; 1.428      ;
+; -0.397 ; memory~106 ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.001     ; 1.428      ;
+; -0.396 ; memory~106 ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.001     ; 1.427      ;
+; -0.395 ; memory~106 ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.001     ; 1.426      ;
+; -0.391 ; memory~18  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.001      ; 1.424      ;
+; -0.390 ; memory~18  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.001      ; 1.423      ;
+; -0.389 ; memory~18  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.001      ; 1.422      ;
+; -0.389 ; memory~34  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 1.424      ;
+; -0.387 ; memory~34  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.003      ; 1.422      ;
+; -0.386 ; memory~115 ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.002     ; 1.416      ;
+; -0.386 ; memory~3   ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; 0.001      ; 1.419      ;
+; -0.385 ; memory~115 ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 1.000        ; -0.002     ; 1.415      ;
++--------+------------+--------------+--------------+-------------+--------------+------------+------------+
+
+
++---------------------------------------------------------------------------------------------------------+
+; Fast Model Setup: 'SW[16]'                                                                              ;
++-------+--------------+------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node    ; To Node    ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+--------------+------------+--------------+-------------+--------------+------------+------------+
+; 0.202 ; writeData[1] ; memory~1   ; SW[17]       ; SW[16]      ; 1.000        ; -0.006     ; 0.824      ;
+; 0.208 ; writeData[3] ; memory~27  ; SW[17]       ; SW[16]      ; 1.000        ; -0.004     ; 0.820      ;
+; 0.209 ; writeData[1] ; memory~9   ; SW[17]       ; SW[16]      ; 1.000        ; -0.005     ; 0.818      ;
+; 0.209 ; writeData[1] ; memory~41  ; SW[17]       ; SW[16]      ; 1.000        ; -0.005     ; 0.818      ;
+; 0.222 ; writeData[1] ; memory~33  ; SW[17]       ; SW[16]      ; 1.000        ; -0.008     ; 0.802      ;
+; 0.226 ; writeData[0] ; memory~32  ; SW[17]       ; SW[16]      ; 1.000        ; -0.008     ; 0.798      ;
+; 0.228 ; writeData[1] ; memory~73  ; SW[17]       ; SW[16]      ; 1.000        ; 0.009      ; 0.813      ;
+; 0.229 ; writeData[0] ; memory~24  ; SW[17]       ; SW[16]      ; 1.000        ; -0.004     ; 0.799      ;
+; 0.232 ; writeData[3] ; memory~51  ; SW[17]       ; SW[16]      ; 1.000        ; -0.008     ; 0.792      ;
+; 0.232 ; writeData[1] ; memory~121 ; SW[17]       ; SW[16]      ; 1.000        ; 0.009      ; 0.809      ;
+; 0.233 ; writeData[3] ; memory~35  ; SW[17]       ; SW[16]      ; 1.000        ; -0.008     ; 0.791      ;
+; 0.296 ; writeData[2] ; memory~50  ; SW[17]       ; SW[16]      ; 1.000        ; -0.008     ; 0.728      ;
+; 0.299 ; writeData[2] ; memory~34  ; SW[17]       ; SW[16]      ; 1.000        ; -0.008     ; 0.725      ;
+; 0.305 ; writeData[2] ; memory~2   ; SW[17]       ; SW[16]      ; 1.000        ; -0.006     ; 0.721      ;
+; 0.306 ; writeData[0] ; memory~16  ; SW[17]       ; SW[16]      ; 1.000        ; -0.003     ; 0.723      ;
+; 0.306 ; writeData[0] ; memory~56  ; SW[17]       ; SW[16]      ; 1.000        ; -0.009     ; 0.717      ;
+; 0.307 ; writeData[2] ; memory~18  ; SW[17]       ; SW[16]      ; 1.000        ; -0.006     ; 0.719      ;
+; 0.308 ; writeData[1] ; memory~17  ; SW[17]       ; SW[16]      ; 1.000        ; -0.006     ; 0.718      ;
+; 0.316 ; writeData[0] ; memory~40  ; SW[17]       ; SW[16]      ; 1.000        ; -0.005     ; 0.711      ;
+; 0.319 ; writeData[2] ; memory~42  ; SW[17]       ; SW[16]      ; 1.000        ; -0.005     ; 0.708      ;
+; 0.319 ; writeData[2] ; memory~10  ; SW[17]       ; SW[16]      ; 1.000        ; -0.005     ; 0.708      ;
+; 0.320 ; writeData[0] ; memory~8   ; SW[17]       ; SW[16]      ; 1.000        ; -0.005     ; 0.707      ;
+; 0.322 ; writeData[1] ; memory~81  ; SW[17]       ; SW[16]      ; 1.000        ; 0.001      ; 0.711      ;
+; 0.330 ; writeData[3] ; memory~75  ; SW[17]       ; SW[16]      ; 1.000        ; 0.000      ; 0.702      ;
+; 0.334 ; writeData[3] ; memory~3   ; SW[17]       ; SW[16]      ; 1.000        ; -0.006     ; 0.692      ;
+; 0.334 ; writeData[3] ; memory~99  ; SW[17]       ; SW[16]      ; 1.000        ; -0.003     ; 0.695      ;
+; 0.335 ; writeData[3] ; memory~67  ; SW[17]       ; SW[16]      ; 1.000        ; 0.000      ; 0.697      ;
+; 0.336 ; writeData[2] ; memory~74  ; SW[17]       ; SW[16]      ; 1.000        ; 0.000      ; 0.696      ;
+; 0.337 ; writeData[2] ; memory~66  ; SW[17]       ; SW[16]      ; 1.000        ; 0.000      ; 0.695      ;
+; 0.340 ; writeData[3] ; memory~115 ; SW[17]       ; SW[16]      ; 1.000        ; -0.003     ; 0.689      ;
+; 0.342 ; writeData[3] ; memory~123 ; SW[17]       ; SW[16]      ; 1.000        ; -0.004     ; 0.686      ;
+; 0.345 ; writeData[0] ; memory~72  ; SW[17]       ; SW[16]      ; 1.000        ; 0.000      ; 0.687      ;
+; 0.346 ; writeData[3] ; memory~19  ; SW[17]       ; SW[16]      ; 1.000        ; -0.003     ; 0.683      ;
+; 0.346 ; writeData[3] ; memory~107 ; SW[17]       ; SW[16]      ; 1.000        ; -0.004     ; 0.682      ;
+; 0.348 ; writeData[0] ; memory~64  ; SW[17]       ; SW[16]      ; 1.000        ; 0.000      ; 0.684      ;
+; 0.348 ; writeData[1] ; memory~113 ; SW[17]       ; SW[16]      ; 1.000        ; 0.002      ; 0.686      ;
+; 0.349 ; writeData[1] ; memory~65  ; SW[17]       ; SW[16]      ; 1.000        ; 0.002      ; 0.685      ;
+; 0.353 ; writeData[2] ; memory~122 ; SW[17]       ; SW[16]      ; 1.000        ; -0.004     ; 0.675      ;
+; 0.356 ; writeData[2] ; memory~106 ; SW[17]       ; SW[16]      ; 1.000        ; -0.004     ; 0.672      ;
+; 0.356 ; writeData[2] ; memory~82  ; SW[17]       ; SW[16]      ; 1.000        ; 0.001      ; 0.677      ;
+; 0.362 ; writeData[0] ; memory~112 ; SW[17]       ; SW[16]      ; 1.000        ; -0.003     ; 0.667      ;
+; 0.362 ; writeData[0] ; memory~96  ; SW[17]       ; SW[16]      ; 1.000        ; -0.003     ; 0.667      ;
+; 0.364 ; writeData[0] ; memory~80  ; SW[17]       ; SW[16]      ; 1.000        ; 0.001      ; 0.669      ;
+; 0.402 ; writeData[0] ; memory~48  ; SW[17]       ; SW[16]      ; 1.000        ; -0.008     ; 0.622      ;
+; 0.403 ; writeData[1] ; memory~105 ; SW[17]       ; SW[16]      ; 1.000        ; 0.008      ; 0.637      ;
+; 0.405 ; writeData[1] ; memory~89  ; SW[17]       ; SW[16]      ; 1.000        ; 0.008      ; 0.635      ;
+; 0.412 ; writeData[1] ; memory~49  ; SW[17]       ; SW[16]      ; 1.000        ; -0.008     ; 0.612      ;
+; 0.413 ; writeData[0] ; memory~0   ; SW[17]       ; SW[16]      ; 1.000        ; -0.006     ; 0.613      ;
+; 0.416 ; writeData[3] ; memory~11  ; SW[17]       ; SW[16]      ; 1.000        ; -0.005     ; 0.611      ;
+; 0.424 ; writeData[2] ; memory~58  ; SW[17]       ; SW[16]      ; 1.000        ; 0.003      ; 0.611      ;
+; 0.426 ; writeData[2] ; memory~26  ; SW[17]       ; SW[16]      ; 1.000        ; 0.003      ; 0.609      ;
+; 0.426 ; writeData[3] ; memory~83  ; SW[17]       ; SW[16]      ; 1.000        ; 0.001      ; 0.607      ;
+; 0.433 ; writeData[0] ; memory~104 ; SW[17]       ; SW[16]      ; 1.000        ; -0.004     ; 0.595      ;
+; 0.433 ; writeData[2] ; memory~114 ; SW[17]       ; SW[16]      ; 1.000        ; 0.002      ; 0.601      ;
+; 0.435 ; writeData[0] ; memory~120 ; SW[17]       ; SW[16]      ; 1.000        ; -0.004     ; 0.593      ;
+; 0.436 ; writeData[3] ; memory~59  ; SW[17]       ; SW[16]      ; 1.000        ; -0.009     ; 0.587      ;
+; 0.438 ; writeData[3] ; memory~43  ; SW[17]       ; SW[16]      ; 1.000        ; -0.009     ; 0.585      ;
+; 0.457 ; writeData[1] ; memory~97  ; SW[17]       ; SW[16]      ; 1.000        ; -0.003     ; 0.572      ;
+; 0.540 ; writeData[1] ; memory~25  ; SW[17]       ; SW[16]      ; 1.000        ; 0.003      ; 0.495      ;
+; 0.541 ; writeData[2] ; memory~98  ; SW[17]       ; SW[16]      ; 1.000        ; -0.003     ; 0.488      ;
+; 0.543 ; writeData[1] ; memory~57  ; SW[17]       ; SW[16]      ; 1.000        ; 0.003      ; 0.492      ;
+; 0.551 ; writeData[3] ; memory~91  ; SW[17]       ; SW[16]      ; 1.000        ; -0.001     ; 0.480      ;
+; 0.636 ; writeData[2] ; memory~90  ; SW[17]       ; SW[16]      ; 1.000        ; -0.001     ; 0.395      ;
+; 0.637 ; writeData[0] ; memory~88  ; SW[17]       ; SW[16]      ; 1.000        ; -0.001     ; 0.394      ;
++-------+--------------+------------+--------------+-------------+--------------+------------+------------+
+
+
++---------------------------------------------------------------------------------------------------------+
+; Fast Model Hold: 'SW[16]'                                                                               ;
++-------+--------------+------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node    ; To Node    ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+--------------+------------+--------------+-------------+--------------+------------+------------+
+; 0.243 ; writeData[0] ; memory~88  ; SW[17]       ; SW[16]      ; 0.000        ; -0.001     ; 0.394      ;
+; 0.244 ; writeData[2] ; memory~90  ; SW[17]       ; SW[16]      ; 0.000        ; -0.001     ; 0.395      ;
+; 0.329 ; writeData[3] ; memory~91  ; SW[17]       ; SW[16]      ; 0.000        ; -0.001     ; 0.480      ;
+; 0.337 ; writeData[1] ; memory~57  ; SW[17]       ; SW[16]      ; 0.000        ; 0.003      ; 0.492      ;
+; 0.339 ; writeData[2] ; memory~98  ; SW[17]       ; SW[16]      ; 0.000        ; -0.003     ; 0.488      ;
+; 0.340 ; writeData[1] ; memory~25  ; SW[17]       ; SW[16]      ; 0.000        ; 0.003      ; 0.495      ;
+; 0.423 ; writeData[1] ; memory~97  ; SW[17]       ; SW[16]      ; 0.000        ; -0.003     ; 0.572      ;
+; 0.442 ; writeData[3] ; memory~43  ; SW[17]       ; SW[16]      ; 0.000        ; -0.009     ; 0.585      ;
+; 0.444 ; writeData[3] ; memory~59  ; SW[17]       ; SW[16]      ; 0.000        ; -0.009     ; 0.587      ;
+; 0.445 ; writeData[0] ; memory~120 ; SW[17]       ; SW[16]      ; 0.000        ; -0.004     ; 0.593      ;
+; 0.447 ; writeData[0] ; memory~104 ; SW[17]       ; SW[16]      ; 0.000        ; -0.004     ; 0.595      ;
+; 0.447 ; writeData[2] ; memory~114 ; SW[17]       ; SW[16]      ; 0.000        ; 0.002      ; 0.601      ;
+; 0.454 ; writeData[2] ; memory~26  ; SW[17]       ; SW[16]      ; 0.000        ; 0.003      ; 0.609      ;
+; 0.454 ; writeData[3] ; memory~83  ; SW[17]       ; SW[16]      ; 0.000        ; 0.001      ; 0.607      ;
+; 0.456 ; writeData[2] ; memory~58  ; SW[17]       ; SW[16]      ; 0.000        ; 0.003      ; 0.611      ;
+; 0.464 ; writeData[3] ; memory~11  ; SW[17]       ; SW[16]      ; 0.000        ; -0.005     ; 0.611      ;
+; 0.467 ; writeData[0] ; memory~0   ; SW[17]       ; SW[16]      ; 0.000        ; -0.006     ; 0.613      ;
+; 0.468 ; writeData[1] ; memory~49  ; SW[17]       ; SW[16]      ; 0.000        ; -0.008     ; 0.612      ;
+; 0.475 ; writeData[1] ; memory~89  ; SW[17]       ; SW[16]      ; 0.000        ; 0.008      ; 0.635      ;
+; 0.477 ; writeData[1] ; memory~105 ; SW[17]       ; SW[16]      ; 0.000        ; 0.008      ; 0.637      ;
+; 0.478 ; writeData[0] ; memory~48  ; SW[17]       ; SW[16]      ; 0.000        ; -0.008     ; 0.622      ;
+; 0.516 ; writeData[0] ; memory~80  ; SW[17]       ; SW[16]      ; 0.000        ; 0.001      ; 0.669      ;
+; 0.518 ; writeData[0] ; memory~112 ; SW[17]       ; SW[16]      ; 0.000        ; -0.003     ; 0.667      ;
+; 0.518 ; writeData[0] ; memory~96  ; SW[17]       ; SW[16]      ; 0.000        ; -0.003     ; 0.667      ;
+; 0.524 ; writeData[2] ; memory~106 ; SW[17]       ; SW[16]      ; 0.000        ; -0.004     ; 0.672      ;
+; 0.524 ; writeData[2] ; memory~82  ; SW[17]       ; SW[16]      ; 0.000        ; 0.001      ; 0.677      ;
+; 0.527 ; writeData[2] ; memory~122 ; SW[17]       ; SW[16]      ; 0.000        ; -0.004     ; 0.675      ;
+; 0.531 ; writeData[1] ; memory~65  ; SW[17]       ; SW[16]      ; 0.000        ; 0.002      ; 0.685      ;
+; 0.532 ; writeData[0] ; memory~64  ; SW[17]       ; SW[16]      ; 0.000        ; 0.000      ; 0.684      ;
+; 0.532 ; writeData[1] ; memory~113 ; SW[17]       ; SW[16]      ; 0.000        ; 0.002      ; 0.686      ;
+; 0.534 ; writeData[3] ; memory~19  ; SW[17]       ; SW[16]      ; 0.000        ; -0.003     ; 0.683      ;
+; 0.534 ; writeData[3] ; memory~107 ; SW[17]       ; SW[16]      ; 0.000        ; -0.004     ; 0.682      ;
+; 0.535 ; writeData[0] ; memory~72  ; SW[17]       ; SW[16]      ; 0.000        ; 0.000      ; 0.687      ;
+; 0.538 ; writeData[3] ; memory~123 ; SW[17]       ; SW[16]      ; 0.000        ; -0.004     ; 0.686      ;
+; 0.540 ; writeData[3] ; memory~115 ; SW[17]       ; SW[16]      ; 0.000        ; -0.003     ; 0.689      ;
+; 0.543 ; writeData[2] ; memory~66  ; SW[17]       ; SW[16]      ; 0.000        ; 0.000      ; 0.695      ;
+; 0.544 ; writeData[2] ; memory~74  ; SW[17]       ; SW[16]      ; 0.000        ; 0.000      ; 0.696      ;
+; 0.545 ; writeData[3] ; memory~67  ; SW[17]       ; SW[16]      ; 0.000        ; 0.000      ; 0.697      ;
+; 0.546 ; writeData[3] ; memory~3   ; SW[17]       ; SW[16]      ; 0.000        ; -0.006     ; 0.692      ;
+; 0.546 ; writeData[3] ; memory~99  ; SW[17]       ; SW[16]      ; 0.000        ; -0.003     ; 0.695      ;
+; 0.550 ; writeData[3] ; memory~75  ; SW[17]       ; SW[16]      ; 0.000        ; 0.000      ; 0.702      ;
+; 0.558 ; writeData[1] ; memory~81  ; SW[17]       ; SW[16]      ; 0.000        ; 0.001      ; 0.711      ;
+; 0.560 ; writeData[0] ; memory~8   ; SW[17]       ; SW[16]      ; 0.000        ; -0.005     ; 0.707      ;
+; 0.561 ; writeData[2] ; memory~42  ; SW[17]       ; SW[16]      ; 0.000        ; -0.005     ; 0.708      ;
+; 0.561 ; writeData[2] ; memory~10  ; SW[17]       ; SW[16]      ; 0.000        ; -0.005     ; 0.708      ;
+; 0.564 ; writeData[0] ; memory~40  ; SW[17]       ; SW[16]      ; 0.000        ; -0.005     ; 0.711      ;
+; 0.572 ; writeData[1] ; memory~17  ; SW[17]       ; SW[16]      ; 0.000        ; -0.006     ; 0.718      ;
+; 0.573 ; writeData[2] ; memory~18  ; SW[17]       ; SW[16]      ; 0.000        ; -0.006     ; 0.719      ;
+; 0.574 ; writeData[0] ; memory~16  ; SW[17]       ; SW[16]      ; 0.000        ; -0.003     ; 0.723      ;
+; 0.574 ; writeData[0] ; memory~56  ; SW[17]       ; SW[16]      ; 0.000        ; -0.009     ; 0.717      ;
+; 0.575 ; writeData[2] ; memory~2   ; SW[17]       ; SW[16]      ; 0.000        ; -0.006     ; 0.721      ;
+; 0.581 ; writeData[2] ; memory~34  ; SW[17]       ; SW[16]      ; 0.000        ; -0.008     ; 0.725      ;
+; 0.584 ; writeData[2] ; memory~50  ; SW[17]       ; SW[16]      ; 0.000        ; -0.008     ; 0.728      ;
+; 0.647 ; writeData[3] ; memory~35  ; SW[17]       ; SW[16]      ; 0.000        ; -0.008     ; 0.791      ;
+; 0.648 ; writeData[3] ; memory~51  ; SW[17]       ; SW[16]      ; 0.000        ; -0.008     ; 0.792      ;
+; 0.648 ; writeData[1] ; memory~121 ; SW[17]       ; SW[16]      ; 0.000        ; 0.009      ; 0.809      ;
+; 0.651 ; writeData[0] ; memory~24  ; SW[17]       ; SW[16]      ; 0.000        ; -0.004     ; 0.799      ;
+; 0.652 ; writeData[1] ; memory~73  ; SW[17]       ; SW[16]      ; 0.000        ; 0.009      ; 0.813      ;
+; 0.654 ; writeData[0] ; memory~32  ; SW[17]       ; SW[16]      ; 0.000        ; -0.008     ; 0.798      ;
+; 0.658 ; writeData[1] ; memory~33  ; SW[17]       ; SW[16]      ; 0.000        ; -0.008     ; 0.802      ;
+; 0.671 ; writeData[1] ; memory~9   ; SW[17]       ; SW[16]      ; 0.000        ; -0.005     ; 0.818      ;
+; 0.671 ; writeData[1] ; memory~41  ; SW[17]       ; SW[16]      ; 0.000        ; -0.005     ; 0.818      ;
+; 0.672 ; writeData[3] ; memory~27  ; SW[17]       ; SW[16]      ; 0.000        ; -0.004     ; 0.820      ;
+; 0.678 ; writeData[1] ; memory~1   ; SW[17]       ; SW[16]      ; 0.000        ; -0.006     ; 0.824      ;
++-------+--------------+------------+--------------+-------------+--------------+------------+------------+
+
+
++---------------------------------------------------------------------------------------------------------+
+; Fast Model Hold: 'SW[14]'                                                                               ;
++-------+------------+--------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node  ; To Node      ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+------------+--------------+--------------+-------------+--------------+------------+------------+
+; 0.740 ; memory~40  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 0.892      ;
+; 0.742 ; memory~40  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 0.894      ;
+; 0.744 ; memory~40  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 0.896      ;
+; 0.786 ; memory~40  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 0.938      ;
+; 0.787 ; memory~40  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 0.939      ;
+; 0.789 ; memory~40  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 0.941      ;
+; 0.789 ; memory~40  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 0.941      ;
+; 0.826 ; memory~41  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 0.978      ;
+; 0.826 ; memory~41  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 0.978      ;
+; 0.827 ; memory~41  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 0.979      ;
+; 0.859 ; memory~74  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.005     ; 1.006      ;
+; 0.859 ; memory~74  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.005     ; 1.006      ;
+; 0.864 ; memory~121 ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.014     ; 1.002      ;
+; 0.864 ; memory~121 ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.014     ; 1.002      ;
+; 0.865 ; memory~121 ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.014     ; 1.003      ;
+; 0.866 ; memory~74  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.005     ; 1.013      ;
+; 0.868 ; memory~74  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.005     ; 1.015      ;
+; 0.889 ; memory~24  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.040      ;
+; 0.891 ; memory~24  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.042      ;
+; 0.893 ; memory~24  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.044      ;
+; 0.901 ; memory~113 ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 1.046      ;
+; 0.901 ; memory~113 ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 1.046      ;
+; 0.902 ; memory~113 ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 1.047      ;
+; 0.909 ; memory~27  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.060      ;
+; 0.909 ; memory~27  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.060      ;
+; 0.913 ; memory~42  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 1.065      ;
+; 0.913 ; memory~42  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 1.065      ;
+; 0.916 ; memory~27  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.067      ;
+; 0.916 ; memory~27  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.067      ;
+; 0.918 ; memory~27  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.069      ;
+; 0.920 ; memory~42  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 1.072      ;
+; 0.921 ; memory~27  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.072      ;
+; 0.922 ; memory~27  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.073      ;
+; 0.922 ; memory~42  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 1.074      ;
+; 0.935 ; memory~24  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.086      ;
+; 0.936 ; memory~24  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.087      ;
+; 0.938 ; memory~24  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.089      ;
+; 0.938 ; memory~24  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.089      ;
+; 0.946 ; memory~74  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.005     ; 1.093      ;
+; 0.947 ; memory~74  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.005     ; 1.094      ;
+; 0.948 ; memory~74  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.005     ; 1.095      ;
+; 0.955 ; memory~41  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 1.107      ;
+; 0.956 ; memory~41  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 1.108      ;
+; 0.960 ; memory~41  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 1.112      ;
+; 0.960 ; memory~41  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 1.112      ;
+; 0.974 ; memory~33  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.003      ; 1.129      ;
+; 0.974 ; memory~33  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.003      ; 1.129      ;
+; 0.975 ; memory~33  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.003      ; 1.130      ;
+; 0.975 ; memory~107 ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.126      ;
+; 0.975 ; memory~107 ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.126      ;
+; 0.980 ; memory~80  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 1.126      ;
+; 0.982 ; memory~80  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 1.128      ;
+; 0.982 ; memory~107 ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.133      ;
+; 0.982 ; memory~107 ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.133      ;
+; 0.984 ; memory~80  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 1.130      ;
+; 0.984 ; memory~107 ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.135      ;
+; 0.987 ; memory~107 ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.138      ;
+; 0.988 ; memory~107 ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.001     ; 1.139      ;
+; 0.989 ; memory~9   ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 1.141      ;
+; 0.989 ; memory~9   ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 1.141      ;
+; 0.990 ; memory~9   ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 1.142      ;
+; 0.993 ; memory~121 ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.014     ; 1.131      ;
+; 0.994 ; memory~121 ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.014     ; 1.132      ;
+; 0.998 ; memory~121 ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.014     ; 1.136      ;
+; 0.998 ; memory~121 ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.014     ; 1.136      ;
+; 1.000 ; memory~42  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 1.152      ;
+; 1.001 ; memory~114 ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 1.146      ;
+; 1.001 ; memory~114 ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 1.146      ;
+; 1.001 ; memory~42  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 1.153      ;
+; 1.002 ; memory~42  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 1.154      ;
+; 1.004 ; memory~82  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 1.150      ;
+; 1.004 ; memory~82  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 1.150      ;
+; 1.008 ; memory~114 ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 1.153      ;
+; 1.010 ; memory~114 ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 1.155      ;
+; 1.011 ; memory~82  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 1.157      ;
+; 1.013 ; memory~82  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 1.159      ;
+; 1.022 ; memory~66  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.005     ; 1.169      ;
+; 1.022 ; memory~66  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.005     ; 1.169      ;
+; 1.026 ; memory~80  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 1.172      ;
+; 1.027 ; memory~73  ; HEX1[3]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.014     ; 1.165      ;
+; 1.027 ; memory~73  ; HEX1[0]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.014     ; 1.165      ;
+; 1.027 ; memory~80  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 1.173      ;
+; 1.028 ; memory~73  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.014     ; 1.166      ;
+; 1.029 ; memory~66  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.005     ; 1.176      ;
+; 1.029 ; memory~80  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 1.175      ;
+; 1.029 ; memory~80  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.006     ; 1.175      ;
+; 1.030 ; memory~113 ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 1.175      ;
+; 1.031 ; memory~66  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.005     ; 1.178      ;
+; 1.031 ; memory~113 ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 1.176      ;
+; 1.035 ; memory~113 ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 1.180      ;
+; 1.035 ; memory~113 ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.007     ; 1.180      ;
+; 1.051 ; memory~91  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.004     ; 1.199      ;
+; 1.051 ; memory~91  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.004     ; 1.199      ;
+; 1.055 ; memory~10  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 1.207      ;
+; 1.055 ; memory~10  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; 0.000      ; 1.207      ;
+; 1.055 ; memory~67  ; HEX1[6]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.005     ; 1.202      ;
+; 1.055 ; memory~67  ; HEX1[5]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.005     ; 1.202      ;
+; 1.058 ; memory~91  ; HEX1[2]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.004     ; 1.206      ;
+; 1.058 ; memory~91  ; HEX1[1]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.004     ; 1.206      ;
+; 1.060 ; memory~91  ; HEX1[4]~reg0 ; SW[16]       ; SW[14]      ; 0.000        ; -0.004     ; 1.208      ;
++-------+------------+--------------+--------------+-------------+--------------+------------+------------+
+
+
++----------------------------------------------------------------------------------------------+
+; Fast Model Minimum Pulse Width: 'SW[16]'                                                     ;
++--------+--------------+----------------+------------------+--------+------------+------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock  ; Clock Edge ; Target     ;
++--------+--------------+----------------+------------------+--------+------------+------------+
+; -1.380 ; 1.000        ; 2.380          ; Port Rate        ; SW[16] ; Rise       ; SW[16]     ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~0   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~0   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~1   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~1   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~10  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~10  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~104 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~104 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~105 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~105 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~106 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~106 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~107 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~107 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~11  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~11  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~112 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~112 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~113 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~113 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~114 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~114 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~115 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~115 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~120 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~120 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~121 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~121 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~122 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~122 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~123 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~123 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~16  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~16  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~17  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~17  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~18  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~18  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~19  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~19  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~2   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~2   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~24  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~24  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~25  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~25  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~26  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~26  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~27  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~27  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~3   ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~3   ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~32  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~32  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~33  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~33  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~34  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~34  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~35  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~35  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~40  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~40  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~41  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~41  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~42  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~42  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~43  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~43  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~48  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~48  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~49  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~49  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~50  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~50  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~51  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~51  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~56  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~56  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~57  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~57  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~58  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~58  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~59  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~59  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~64  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~64  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~65  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~65  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~66  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~66  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~67  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~67  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~72  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~72  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~73  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~73  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~74  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[16] ; Rise       ; memory~74  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[16] ; Rise       ; memory~75  ;
++--------+--------------+----------------+------------------+--------+------------+------------+
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Fast Model Minimum Pulse Width: 'SW[14]'                                                                  ;
++--------+--------------+----------------+------------------+--------+------------+-------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock  ; Clock Edge ; Target                  ;
++--------+--------------+----------------+------------------+--------+------------+-------------------------+
+; -1.380 ; 1.000        ; 2.380          ; Port Rate        ; SW[14] ; Rise       ; SW[14]                  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[0]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[0]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[1]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[1]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[2]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[2]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[3]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[3]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[4]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[4]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[5]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[5]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[6]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[6]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[0]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[0]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[1]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[1]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[2]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[2]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[3]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[3]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[4]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[4]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[5]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[5]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[6]~reg0            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[6]~reg0            ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[0]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[0]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[1]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[1]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[2]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[2]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[3]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[3]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[4]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[4]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[5]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[5]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX0[6]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX0[6]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[0]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[0]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[1]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[1]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[2]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[2]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[3]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[3]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[4]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[4]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[5]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[5]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; HEX1[6]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; HEX1[6]~reg0|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; SW[14]|combout          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; SW[14]|combout          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; SW[14]~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; SW[14]~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[14] ; Rise       ; SW[14]~clkctrl|outclk   ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[14] ; Rise       ; SW[14]~clkctrl|outclk   ;
++--------+--------------+----------------+------------------+--------+------------+-------------------------+
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Fast Model Minimum Pulse Width: 'SW[17]'                                                                  ;
++--------+--------------+----------------+------------------+--------+------------+-------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock  ; Clock Edge ; Target                  ;
++--------+--------------+----------------+------------------+--------+------------+-------------------------+
+; -1.380 ; 1.000        ; 2.380          ; Port Rate        ; SW[17] ; Rise       ; SW[17]                  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[17] ; Rise       ; writeData[0]            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[17] ; Rise       ; writeData[0]            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[17] ; Rise       ; writeData[1]            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[17] ; Rise       ; writeData[1]            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[17] ; Rise       ; writeData[2]            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[17] ; Rise       ; writeData[2]            ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; SW[17] ; Rise       ; writeData[3]            ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; SW[17] ; Rise       ; writeData[3]            ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[17] ; Rise       ; SW[17]|combout          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[17] ; Rise       ; SW[17]|combout          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[17] ; Rise       ; SW[17]~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[17] ; Rise       ; SW[17]~clkctrl|inclk[0] ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[17] ; Rise       ; SW[17]~clkctrl|outclk   ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[17] ; Rise       ; SW[17]~clkctrl|outclk   ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[17] ; Rise       ; writeData[0]|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[17] ; Rise       ; writeData[0]|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[17] ; Rise       ; writeData[1]|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[17] ; Rise       ; writeData[1]|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[17] ; Rise       ; writeData[2]|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[17] ; Rise       ; writeData[2]|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; SW[17] ; Rise       ; writeData[3]|clk        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; SW[17] ; Rise       ; writeData[3]|clk        ;
++--------+--------------+----------------+------------------+--------+------------+-------------------------+
+
+
++-----------------------------------------------------------------------+
+; Setup Times                                                           ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; SW[*]     ; SW[14]     ; 3.390 ; 3.390 ; Rise       ; SW[14]          ;
+;  SW[0]    ; SW[14]     ; 3.374 ; 3.374 ; Rise       ; SW[14]          ;
+;  SW[1]    ; SW[14]     ; 3.390 ; 3.390 ; Rise       ; SW[14]          ;
+;  SW[2]    ; SW[14]     ; 3.284 ; 3.284 ; Rise       ; SW[14]          ;
+;  SW[3]    ; SW[14]     ; 2.593 ; 2.593 ; Rise       ; SW[14]          ;
+;  SW[11]   ; SW[14]     ; 2.268 ; 2.268 ; Rise       ; SW[14]          ;
+; SW[*]     ; SW[16]     ; 3.250 ; 3.250 ; Rise       ; SW[16]          ;
+;  SW[0]    ; SW[16]     ; 3.139 ; 3.139 ; Rise       ; SW[16]          ;
+;  SW[1]    ; SW[16]     ; 3.201 ; 3.201 ; Rise       ; SW[16]          ;
+;  SW[2]    ; SW[16]     ; 3.250 ; 3.250 ; Rise       ; SW[16]          ;
+;  SW[3]    ; SW[16]     ; 2.900 ; 2.900 ; Rise       ; SW[16]          ;
+;  SW[10]   ; SW[16]     ; 3.115 ; 3.115 ; Rise       ; SW[16]          ;
+; SW[*]     ; SW[17]     ; 2.043 ; 2.043 ; Rise       ; SW[17]          ;
+;  SW[4]    ; SW[17]     ; 1.962 ; 1.962 ; Rise       ; SW[17]          ;
+;  SW[5]    ; SW[17]     ; 2.043 ; 2.043 ; Rise       ; SW[17]          ;
+;  SW[6]    ; SW[17]     ; 1.974 ; 1.974 ; Rise       ; SW[17]          ;
+;  SW[7]    ; SW[17]     ; 1.860 ; 1.860 ; Rise       ; SW[17]          ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; SW[*]     ; SW[14]     ; -1.828 ; -1.828 ; Rise       ; SW[14]          ;
+;  SW[0]    ; SW[14]     ; -2.148 ; -2.148 ; Rise       ; SW[14]          ;
+;  SW[1]    ; SW[14]     ; -2.134 ; -2.134 ; Rise       ; SW[14]          ;
+;  SW[2]    ; SW[14]     ; -1.990 ; -1.990 ; Rise       ; SW[14]          ;
+;  SW[3]    ; SW[14]     ; -1.828 ; -1.828 ; Rise       ; SW[14]          ;
+;  SW[11]   ; SW[14]     ; -2.148 ; -2.148 ; Rise       ; SW[14]          ;
+; SW[*]     ; SW[16]     ; -2.214 ; -2.214 ; Rise       ; SW[16]          ;
+;  SW[0]    ; SW[16]     ; -2.362 ; -2.362 ; Rise       ; SW[16]          ;
+;  SW[1]    ; SW[16]     ; -2.255 ; -2.255 ; Rise       ; SW[16]          ;
+;  SW[2]    ; SW[16]     ; -2.246 ; -2.246 ; Rise       ; SW[16]          ;
+;  SW[3]    ; SW[16]     ; -2.214 ; -2.214 ; Rise       ; SW[16]          ;
+;  SW[10]   ; SW[16]     ; -2.347 ; -2.347 ; Rise       ; SW[16]          ;
+; SW[*]     ; SW[17]     ; -1.740 ; -1.740 ; Rise       ; SW[17]          ;
+;  SW[4]    ; SW[17]     ; -1.842 ; -1.842 ; Rise       ; SW[17]          ;
+;  SW[5]    ; SW[17]     ; -1.923 ; -1.923 ; Rise       ; SW[17]          ;
+;  SW[6]    ; SW[17]     ; -1.854 ; -1.854 ; Rise       ; SW[17]          ;
+;  SW[7]    ; SW[17]     ; -1.740 ; -1.740 ; Rise       ; SW[17]          ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Clock to Output Times                                                 ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; HEX0[*]   ; SW[14]     ; 4.035 ; 4.035 ; Rise       ; SW[14]          ;
+;  HEX0[0]  ; SW[14]     ; 4.035 ; 4.035 ; Rise       ; SW[14]          ;
+;  HEX0[1]  ; SW[14]     ; 3.767 ; 3.767 ; Rise       ; SW[14]          ;
+;  HEX0[2]  ; SW[14]     ; 3.933 ; 3.933 ; Rise       ; SW[14]          ;
+;  HEX0[3]  ; SW[14]     ; 3.774 ; 3.774 ; Rise       ; SW[14]          ;
+;  HEX0[4]  ; SW[14]     ; 3.855 ; 3.855 ; Rise       ; SW[14]          ;
+;  HEX0[5]  ; SW[14]     ; 4.023 ; 4.023 ; Rise       ; SW[14]          ;
+;  HEX0[6]  ; SW[14]     ; 3.779 ; 3.779 ; Rise       ; SW[14]          ;
+; HEX1[*]   ; SW[14]     ; 3.996 ; 3.996 ; Rise       ; SW[14]          ;
+;  HEX1[0]  ; SW[14]     ; 3.799 ; 3.799 ; Rise       ; SW[14]          ;
+;  HEX1[1]  ; SW[14]     ; 3.774 ; 3.774 ; Rise       ; SW[14]          ;
+;  HEX1[2]  ; SW[14]     ; 3.755 ; 3.755 ; Rise       ; SW[14]          ;
+;  HEX1[3]  ; SW[14]     ; 3.996 ; 3.996 ; Rise       ; SW[14]          ;
+;  HEX1[4]  ; SW[14]     ; 3.866 ; 3.866 ; Rise       ; SW[14]          ;
+;  HEX1[5]  ; SW[14]     ; 3.877 ; 3.877 ; Rise       ; SW[14]          ;
+;  HEX1[6]  ; SW[14]     ; 3.938 ; 3.938 ; Rise       ; SW[14]          ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Minimum Clock to Output Times                                         ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; HEX0[*]   ; SW[14]     ; 3.767 ; 3.767 ; Rise       ; SW[14]          ;
+;  HEX0[0]  ; SW[14]     ; 4.035 ; 4.035 ; Rise       ; SW[14]          ;
+;  HEX0[1]  ; SW[14]     ; 3.767 ; 3.767 ; Rise       ; SW[14]          ;
+;  HEX0[2]  ; SW[14]     ; 3.933 ; 3.933 ; Rise       ; SW[14]          ;
+;  HEX0[3]  ; SW[14]     ; 3.774 ; 3.774 ; Rise       ; SW[14]          ;
+;  HEX0[4]  ; SW[14]     ; 3.855 ; 3.855 ; Rise       ; SW[14]          ;
+;  HEX0[5]  ; SW[14]     ; 4.023 ; 4.023 ; Rise       ; SW[14]          ;
+;  HEX0[6]  ; SW[14]     ; 3.779 ; 3.779 ; Rise       ; SW[14]          ;
+; HEX1[*]   ; SW[14]     ; 3.755 ; 3.755 ; Rise       ; SW[14]          ;
+;  HEX1[0]  ; SW[14]     ; 3.799 ; 3.799 ; Rise       ; SW[14]          ;
+;  HEX1[1]  ; SW[14]     ; 3.774 ; 3.774 ; Rise       ; SW[14]          ;
+;  HEX1[2]  ; SW[14]     ; 3.755 ; 3.755 ; Rise       ; SW[14]          ;
+;  HEX1[3]  ; SW[14]     ; 3.996 ; 3.996 ; Rise       ; SW[14]          ;
+;  HEX1[4]  ; SW[14]     ; 3.866 ; 3.866 ; Rise       ; SW[14]          ;
+;  HEX1[5]  ; SW[14]     ; 3.877 ; 3.877 ; Rise       ; SW[14]          ;
+;  HEX1[6]  ; SW[14]     ; 3.938 ; 3.938 ; Rise       ; SW[14]          ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                           ;
++------------------+---------+-------+----------+---------+---------------------+
+; Clock            ; Setup   ; Hold  ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+---------+-------+----------+---------+---------------------+
+; Worst-case Slack ; -2.469  ; 0.243 ; N/A      ; N/A     ; -1.380              ;
+;  SW[14]          ; -2.469  ; 0.740 ; N/A      ; N/A     ; -1.380              ;
+;  SW[16]          ; -0.655  ; 0.243 ; N/A      ; N/A     ; -1.380              ;
+;  SW[17]          ; N/A     ; N/A   ; N/A      ; N/A     ; -1.380              ;
+; Design-wide TNS  ; -39.737 ; 0.0   ; 0.0      ; 0.0     ; -86.14              ;
+;  SW[14]          ; -17.194 ; 0.000 ; N/A      ; N/A     ; -15.380             ;
+;  SW[16]          ; -22.543 ; 0.000 ; N/A      ; N/A     ; -65.380             ;
+;  SW[17]          ; N/A     ; N/A   ; N/A      ; N/A     ; -5.380              ;
++------------------+---------+-------+----------+---------+---------------------+
+
+
++-----------------------------------------------------------------------+
+; Setup Times                                                           ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; SW[*]     ; SW[14]     ; 6.891 ; 6.891 ; Rise       ; SW[14]          ;
+;  SW[0]    ; SW[14]     ; 6.848 ; 6.848 ; Rise       ; SW[14]          ;
+;  SW[1]    ; SW[14]     ; 6.891 ; 6.891 ; Rise       ; SW[14]          ;
+;  SW[2]    ; SW[14]     ; 6.761 ; 6.761 ; Rise       ; SW[14]          ;
+;  SW[3]    ; SW[14]     ; 5.155 ; 5.155 ; Rise       ; SW[14]          ;
+;  SW[11]   ; SW[14]     ; 4.147 ; 4.147 ; Rise       ; SW[14]          ;
+; SW[*]     ; SW[16]     ; 6.317 ; 6.317 ; Rise       ; SW[16]          ;
+;  SW[0]    ; SW[16]     ; 6.108 ; 6.108 ; Rise       ; SW[16]          ;
+;  SW[1]    ; SW[16]     ; 6.234 ; 6.234 ; Rise       ; SW[16]          ;
+;  SW[2]    ; SW[16]     ; 6.317 ; 6.317 ; Rise       ; SW[16]          ;
+;  SW[3]    ; SW[16]     ; 5.625 ; 5.625 ; Rise       ; SW[16]          ;
+;  SW[10]   ; SW[16]     ; 6.065 ; 6.065 ; Rise       ; SW[16]          ;
+; SW[*]     ; SW[17]     ; 3.819 ; 3.819 ; Rise       ; SW[17]          ;
+;  SW[4]    ; SW[17]     ; 3.621 ; 3.621 ; Rise       ; SW[17]          ;
+;  SW[5]    ; SW[17]     ; 3.819 ; 3.819 ; Rise       ; SW[17]          ;
+;  SW[6]    ; SW[17]     ; 3.718 ; 3.718 ; Rise       ; SW[17]          ;
+;  SW[7]    ; SW[17]     ; 3.461 ; 3.461 ; Rise       ; SW[17]          ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; SW[*]     ; SW[14]     ; -1.828 ; -1.828 ; Rise       ; SW[14]          ;
+;  SW[0]    ; SW[14]     ; -2.148 ; -2.148 ; Rise       ; SW[14]          ;
+;  SW[1]    ; SW[14]     ; -2.134 ; -2.134 ; Rise       ; SW[14]          ;
+;  SW[2]    ; SW[14]     ; -1.990 ; -1.990 ; Rise       ; SW[14]          ;
+;  SW[3]    ; SW[14]     ; -1.828 ; -1.828 ; Rise       ; SW[14]          ;
+;  SW[11]   ; SW[14]     ; -2.148 ; -2.148 ; Rise       ; SW[14]          ;
+; SW[*]     ; SW[16]     ; -2.214 ; -2.214 ; Rise       ; SW[16]          ;
+;  SW[0]    ; SW[16]     ; -2.362 ; -2.362 ; Rise       ; SW[16]          ;
+;  SW[1]    ; SW[16]     ; -2.255 ; -2.255 ; Rise       ; SW[16]          ;
+;  SW[2]    ; SW[16]     ; -2.246 ; -2.246 ; Rise       ; SW[16]          ;
+;  SW[3]    ; SW[16]     ; -2.214 ; -2.214 ; Rise       ; SW[16]          ;
+;  SW[10]   ; SW[16]     ; -2.347 ; -2.347 ; Rise       ; SW[16]          ;
+; SW[*]     ; SW[17]     ; -1.740 ; -1.740 ; Rise       ; SW[17]          ;
+;  SW[4]    ; SW[17]     ; -1.842 ; -1.842 ; Rise       ; SW[17]          ;
+;  SW[5]    ; SW[17]     ; -1.923 ; -1.923 ; Rise       ; SW[17]          ;
+;  SW[6]    ; SW[17]     ; -1.854 ; -1.854 ; Rise       ; SW[17]          ;
+;  SW[7]    ; SW[17]     ; -1.740 ; -1.740 ; Rise       ; SW[17]          ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Clock to Output Times                                                 ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; HEX0[*]   ; SW[14]     ; 7.193 ; 7.193 ; Rise       ; SW[14]          ;
+;  HEX0[0]  ; SW[14]     ; 7.193 ; 7.193 ; Rise       ; SW[14]          ;
+;  HEX0[1]  ; SW[14]     ; 6.638 ; 6.638 ; Rise       ; SW[14]          ;
+;  HEX0[2]  ; SW[14]     ; 6.933 ; 6.933 ; Rise       ; SW[14]          ;
+;  HEX0[3]  ; SW[14]     ; 6.644 ; 6.644 ; Rise       ; SW[14]          ;
+;  HEX0[4]  ; SW[14]     ; 6.852 ; 6.852 ; Rise       ; SW[14]          ;
+;  HEX0[5]  ; SW[14]     ; 7.176 ; 7.176 ; Rise       ; SW[14]          ;
+;  HEX0[6]  ; SW[14]     ; 6.655 ; 6.655 ; Rise       ; SW[14]          ;
+; HEX1[*]   ; SW[14]     ; 7.128 ; 7.128 ; Rise       ; SW[14]          ;
+;  HEX1[0]  ; SW[14]     ; 6.684 ; 6.684 ; Rise       ; SW[14]          ;
+;  HEX1[1]  ; SW[14]     ; 6.652 ; 6.652 ; Rise       ; SW[14]          ;
+;  HEX1[2]  ; SW[14]     ; 6.635 ; 6.635 ; Rise       ; SW[14]          ;
+;  HEX1[3]  ; SW[14]     ; 7.128 ; 7.128 ; Rise       ; SW[14]          ;
+;  HEX1[4]  ; SW[14]     ; 6.872 ; 6.872 ; Rise       ; SW[14]          ;
+;  HEX1[5]  ; SW[14]     ; 6.889 ; 6.889 ; Rise       ; SW[14]          ;
+;  HEX1[6]  ; SW[14]     ; 6.951 ; 6.951 ; Rise       ; SW[14]          ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Minimum Clock to Output Times                                         ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; HEX0[*]   ; SW[14]     ; 3.767 ; 3.767 ; Rise       ; SW[14]          ;
+;  HEX0[0]  ; SW[14]     ; 4.035 ; 4.035 ; Rise       ; SW[14]          ;
+;  HEX0[1]  ; SW[14]     ; 3.767 ; 3.767 ; Rise       ; SW[14]          ;
+;  HEX0[2]  ; SW[14]     ; 3.933 ; 3.933 ; Rise       ; SW[14]          ;
+;  HEX0[3]  ; SW[14]     ; 3.774 ; 3.774 ; Rise       ; SW[14]          ;
+;  HEX0[4]  ; SW[14]     ; 3.855 ; 3.855 ; Rise       ; SW[14]          ;
+;  HEX0[5]  ; SW[14]     ; 4.023 ; 4.023 ; Rise       ; SW[14]          ;
+;  HEX0[6]  ; SW[14]     ; 3.779 ; 3.779 ; Rise       ; SW[14]          ;
+; HEX1[*]   ; SW[14]     ; 3.755 ; 3.755 ; Rise       ; SW[14]          ;
+;  HEX1[0]  ; SW[14]     ; 3.799 ; 3.799 ; Rise       ; SW[14]          ;
+;  HEX1[1]  ; SW[14]     ; 3.774 ; 3.774 ; Rise       ; SW[14]          ;
+;  HEX1[2]  ; SW[14]     ; 3.755 ; 3.755 ; Rise       ; SW[14]          ;
+;  HEX1[3]  ; SW[14]     ; 3.996 ; 3.996 ; Rise       ; SW[14]          ;
+;  HEX1[4]  ; SW[14]     ; 3.866 ; 3.866 ; Rise       ; SW[14]          ;
+;  HEX1[5]  ; SW[14]     ; 3.877 ; 3.877 ; Rise       ; SW[14]          ;
+;  HEX1[6]  ; SW[14]     ; 3.938 ; 3.938 ; Rise       ; SW[14]          ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------+
+; Setup Transfers                                                   ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; SW[16]     ; SW[14]   ; 448      ; 0        ; 0        ; 0        ;
+; SW[17]     ; SW[16]   ; 64       ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-------------------------------------------------------------------+
+; Hold Transfers                                                    ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; SW[16]     ; SW[14]   ; 448      ; 0        ; 0        ; 0        ;
+; SW[17]     ; SW[16]   ; 64       ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths                            ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 10    ; 10   ;
+; Unconstrained Input Port Paths  ; 387   ; 387  ;
+; Unconstrained Output Ports      ; 14    ; 14   ;
+; Unconstrained Output Port Paths ; 14    ; 14   ;
++---------------------------------+-------+------+
+
+
++------------------------------------+
+; TimeQuest Timing Analyzer Messages ;
++------------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit TimeQuest Timing Analyzer
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+    Info: Processing started: Sun Jan 05 11:40:17 2025
+Info: Command: quartus_sta memoriadados -c memoriadados
+Info: qsta_default_script.tcl version: #1
+Warning (20028): Parallel compilation is not licensed and has been disabled
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Critical Warning (332012): Synopsys Design Constraints File file not found: 'memoriadados.sdc'. A Synopsys Design Constraints File is required by the TimeQuest Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332105): Deriving Clocks
+    Info (332105): create_clock -period 1.000 -name SW[14] SW[14]
+    Info (332105): create_clock -period 1.000 -name SW[16] SW[16]
+    Info (332105): create_clock -period 1.000 -name SW[17] SW[17]
+Info: Found TIMEQUEST_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow Model
+Info (332140): No fmax paths to report
+Critical Warning (332148): Timing requirements not met
+Info (332146): Worst-case setup slack is -2.469
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -2.469       -17.194 SW[14] 
+    Info (332119):    -0.655       -22.543 SW[16] 
+Info (332146): Worst-case hold slack is 0.532
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     0.532         0.000 SW[16] 
+    Info (332119):     1.661         0.000 SW[14] 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is -1.380
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.380       -65.380 SW[16] 
+    Info (332119):    -1.380       -15.380 SW[14] 
+    Info (332119):    -1.380        -5.380 SW[17] 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info: Analyzing Fast Model
+Critical Warning (332148): Timing requirements not met
+Info (332146): Worst-case setup slack is -0.534
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -0.534        -3.681 SW[14] 
+    Info (332119):     0.202         0.000 SW[16] 
+Info (332146): Worst-case hold slack is 0.243
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     0.243         0.000 SW[16] 
+    Info (332119):     0.740         0.000 SW[14] 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is -1.380
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.380       -65.380 SW[16] 
+    Info (332119):    -1.380       -15.380 SW[14] 
+    Info (332119):    -1.380        -5.380 SW[17] 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus II 64-Bit TimeQuest Timing Analyzer was successful. 0 errors, 4 warnings
+    Info: Peak virtual memory: 4544 megabytes
+    Info: Processing ended: Sun Jan 05 11:40:18 2025
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:00
+
+

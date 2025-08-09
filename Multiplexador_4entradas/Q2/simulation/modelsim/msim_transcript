@@ -1,0 +1,40 @@
+# Reading C:/altera/13.0sp1/modelsim_ase/tcl/vsim/pref.tcl 
+# do muxG41_run_msim_rtl_verilog.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Copying C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# 
+# vlog -vlog01compat -work work +incdir+C:/Users/sophi/OneDrive/Área\ de\ Trabalho/PRATICA3FINAL/Q2 {C:/Users/sophi/OneDrive/Área de Trabalho/PRATICA3FINAL/Q2/muxG41.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module muxG41
+# -- Compiling module decodificador
+# 
+# Top level modules:
+# 	muxG41
+# 
+vsim work.muxG41
+# vsim work.muxG41 
+# Loading work.muxG41
+# Loading work.decodificador
+add wave -position end  sim:/muxG41/HEX0[0]
+add wave -position insertpoint  \
+{sim:/muxG41/HEX0[0]}
+add wave -position end  sim:/muxG41/SW[1]
+add wave -position end  sim:/muxG41/HEX0[0]
+add wave -position end  sim:/muxG41/SW[1]
+add wave -position end  sim:/muxG41/SW[0]
+add wave -position end  sim:/muxG41/SW
+add wave -position end  sim:/muxG41/HEX0
+force -freeze {sim:/muxG41/SW[0]} 1 0, 0 {25 ps} -r 50
+force -freeze {sim:/muxG41/SW[1]} 1 0, 0 {12 ps} -r 25
+run
+force -freeze {sim:/muxG41/SW[0]} 00 0
+run
+force -freeze sim:/muxG41/SW 01 0
+run

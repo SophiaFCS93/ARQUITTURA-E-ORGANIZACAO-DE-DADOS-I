@@ -1,0 +1,37 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow Model Setup 'SW[17]'
+Slack : -1.914
+TNS   : -9.570
+
+Type  : Slow Model Hold 'SW[17]'
+Slack : 0.638
+TNS   : 0.000
+
+Type  : Slow Model Minimum Pulse Width 'SW[17]'
+Slack : -2.000
+TNS   : -60.380
+
+Type  : Slow Model Minimum Pulse Width 'SW[16]'
+Slack : -1.380
+TNS   : -5.380
+
+Type  : Fast Model Setup 'SW[17]'
+Slack : -1.460
+TNS   : -7.300
+
+Type  : Fast Model Hold 'SW[17]'
+Slack : 0.252
+TNS   : 0.000
+
+Type  : Fast Model Minimum Pulse Width 'SW[17]'
+Slack : -2.000
+TNS   : -60.380
+
+Type  : Fast Model Minimum Pulse Width 'SW[16]'
+Slack : -1.380
+TNS   : -5.380
+
+------------------------------------------------------------

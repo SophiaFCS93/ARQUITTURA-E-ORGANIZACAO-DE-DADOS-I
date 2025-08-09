@@ -1,0 +1,73 @@
+# Reading C:/altera/13.0sp1/modelsim_ase/tcl/vsim/pref.tcl 
+# do Decod_run_msim_rtl_verilog.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Copying C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# 
+# vlog -vlog01compat -work work +incdir+C:/Users/sophi/OneDrive/Área\ de\ Trabalho/PRATICA3FINAL/Q1 {C:/Users/sophi/OneDrive/Área de Trabalho/PRATICA3FINAL/Q1/Decod.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module Decod
+# -- Compiling module DecodInstancia
+# 
+# Top level modules:
+# 	Decod
+# 
+vsim work.DecodInstancia
+# vsim work.DecodInstancia 
+# Loading work.DecodInstancia
+add wave -position end  sim:/DecodInstancia/entradaBin[0]
+add wave -position end  sim:/DecodInstancia/entradaBin[1]
+add wave -position end  sim:/DecodInstancia/entradaBin[2]
+add wave -position end  sim:/DecodInstancia/entradaBin[3]
+add wave -position end  sim:/DecodInstancia/entradaBin[4]
+add wave -position end  sim:/DecodInstancia/entradaBin[5]
+add wave -position end  sim:/DecodInstancia/entradaBin[6]
+add wave -position end  sim:/DecodInstancia/entradaBin
+wave create -driver freeze -pattern constant -value 0000001 -range 6 0 -starttime 0ps -endtime 1000ps sim:/DecodInstancia/entradaBin
+wave create -driver expectedOutput -pattern constant -value 0000001 -range 0 6 -starttime 0ps -endtime 1000ps sim:/DecodInstancia/outputSegmentos
+run
+add wave -position end  sim:/DecodInstancia/outputSegmentos
+add wave -position end  sim:/DecodInstancia/outputSegmentos[0]
+add wave -position end  sim:/DecodInstancia/outputSegmentos[1]
+add wave -position end  sim:/DecodInstancia/outputSegmentos[2]
+add wave -position end  sim:/DecodInstancia/outputSegmentos[3]
+add wave -position end  sim:/DecodInstancia/outputSegmentos[4]
+add wave -position end  sim:/DecodInstancia/outputSegmentos[5]
+add wave -position end  sim:/DecodInstancia/outputSegmentos[6]
+run
+force -freeze sim:/DecodInstancia/entradaBin 0000010 0
+run
+wave create -driver freeze -pattern constant -value 0000110 -range 6 0 -starttime 0ps -endtime 1000ps sim:/DecodInstancia/entradaBin
+run
+run
+restart
+force -freeze sim:/DecodInstancia/entradaBin 0000001 0
+run
+force -freeze sim:/DecodInstancia/entradaBin 00000001 0
+run
+restart
+force -freeze sim:/DecodInstancia/entradaBin 0000001 0
+run
+force -freeze sim:/DecodInstancia/entradaBin 0000010 0
+run
+force -freeze sim:/DecodInstancia/entradaBin 0000011 0
+run
+force -freeze sim:/DecodInstancia/entradaBin 0000100 0
+force -freeze sim:/DecodInstancia/entradaBin 0000100 0
+run
+force -freeze sim:/DecodInstancia/entradaBin 0000101 0
+run
+force -freeze sim:/DecodInstancia/entradaBin 0000110 0
+run
+force -freeze sim:/DecodInstancia/entradaBin 0000111 0
+run
+force -freeze sim:/DecodInstancia/entradaBin 0001000 0
+run
+force -freeze sim:/DecodInstancia/entradaBin 0001001 0
+run

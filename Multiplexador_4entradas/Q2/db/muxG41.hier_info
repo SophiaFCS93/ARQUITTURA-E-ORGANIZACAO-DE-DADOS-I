@@ -1,0 +1,26 @@
+|muxG41
+SW[0] => SW[0].IN1
+SW[1] => SW[1].IN1
+HEX0[6] <= decodificador:dec_unidades.port1
+HEX0[5] <= decodificador:dec_unidades.port1
+HEX0[4] <= decodificador:dec_unidades.port1
+HEX0[3] <= decodificador:dec_unidades.port1
+HEX0[2] <= decodificador:dec_unidades.port1
+HEX0[1] <= decodificador:dec_unidades.port1
+HEX0[0] <= decodificador:dec_unidades.port1
+
+
+|muxG41|decodificador:dec_unidades
+entrada[0] => Decoder0.IN1
+entrada[0] => segmentos[4].DATAIN
+entrada[1] => Decoder0.IN0
+entrada[1] => segmentos[6].DATAIN
+segmentos[6] <= entrada[1].DB_MAX_OUTPUT_PORT_TYPE
+segmentos[5] <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+segmentos[4] <= entrada[0].DB_MAX_OUTPUT_PORT_TYPE
+segmentos[3] <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+segmentos[2] <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+segmentos[1] <= <GND>
+segmentos[0] <= Decoder0.DB_MAX_OUTPUT_PORT_TYPE
+
+

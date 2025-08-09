@@ -1,0 +1,1426 @@
+// Copyright (C) 1991-2013 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+// VENDOR "Altera"
+// PROGRAM "Quartus II 64-Bit"
+// VERSION "Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition"
+
+// DATE "01/09/2025 21:02:50"
+
+// 
+// Device: Altera EP2C35F672C6 Package FBGA672
+// 
+
+// 
+// This Verilog file should be used for ModelSim-Altera (SystemVerilog) only
+// 
+
+`timescale 1 ps/ 1 ps
+
+module memoriaInstrucoes (
+	readAddress,
+	instruction);
+input 	reg [4:0] readAddress ;
+output 	reg [31:0] instruction ;
+
+// Design Ports Information
+// readAddress[0]	=>  Location: PIN_C13,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// readAddress[1]	=>  Location: PIN_D13,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// readAddress[2]	=>  Location: PIN_D10,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// readAddress[3]	=>  Location: PIN_AB4,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// readAddress[4]	=>  Location: PIN_A9,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+// instruction[0]	=>  Location: PIN_C9,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[1]	=>  Location: PIN_AF21,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[2]	=>  Location: PIN_U21,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[3]	=>  Location: PIN_G10,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[4]	=>  Location: PIN_U26,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[5]	=>  Location: PIN_G9,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[6]	=>  Location: PIN_J6,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[7]	=>  Location: PIN_AE23,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[8]	=>  Location: PIN_C11,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[9]	=>  Location: PIN_AE20,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[10]	=>  Location: PIN_A4,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[11]	=>  Location: PIN_T24,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[12]	=>  Location: PIN_A7,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[13]	=>  Location: PIN_H4,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[14]	=>  Location: PIN_AC10,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[15]	=>  Location: PIN_AB26,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[16]	=>  Location: PIN_P6,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[17]	=>  Location: PIN_C7,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[18]	=>  Location: PIN_AA18,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[19]	=>  Location: PIN_D7,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[20]	=>  Location: PIN_U9,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[21]	=>  Location: PIN_J14,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[22]	=>  Location: PIN_D12,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[23]	=>  Location: PIN_F10,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[24]	=>  Location: PIN_D5,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[25]	=>  Location: PIN_B21,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[26]	=>  Location: PIN_Y18,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[27]	=>  Location: PIN_H8,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[28]	=>  Location: PIN_A10,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[29]	=>  Location: PIN_B19,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[30]	=>  Location: PIN_B10,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+// instruction[31]	=>  Location: PIN_K9,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+
+
+wire gnd;
+wire vcc;
+wire unknown;
+
+assign gnd = 1'b0;
+assign vcc = 1'b1;
+assign unknown = 1'bx;
+
+tri1 devclrn;
+tri1 devpor;
+tri1 devoe;
+// synopsys translate_off
+initial $sdf_annotate("memoriaInstrucoes_v_fast.sdo");
+// synopsys translate_on
+
+
+
+// Location: PIN_C13,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+cycloneii_io \readAddress[0]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(readAddress[0]));
+// synopsys translate_off
+defparam \readAddress[0]~I .input_async_reset = "none";
+defparam \readAddress[0]~I .input_power_up = "low";
+defparam \readAddress[0]~I .input_register_mode = "none";
+defparam \readAddress[0]~I .input_sync_reset = "none";
+defparam \readAddress[0]~I .oe_async_reset = "none";
+defparam \readAddress[0]~I .oe_power_up = "low";
+defparam \readAddress[0]~I .oe_register_mode = "none";
+defparam \readAddress[0]~I .oe_sync_reset = "none";
+defparam \readAddress[0]~I .operation_mode = "input";
+defparam \readAddress[0]~I .output_async_reset = "none";
+defparam \readAddress[0]~I .output_power_up = "low";
+defparam \readAddress[0]~I .output_register_mode = "none";
+defparam \readAddress[0]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_D13,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+cycloneii_io \readAddress[1]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(readAddress[1]));
+// synopsys translate_off
+defparam \readAddress[1]~I .input_async_reset = "none";
+defparam \readAddress[1]~I .input_power_up = "low";
+defparam \readAddress[1]~I .input_register_mode = "none";
+defparam \readAddress[1]~I .input_sync_reset = "none";
+defparam \readAddress[1]~I .oe_async_reset = "none";
+defparam \readAddress[1]~I .oe_power_up = "low";
+defparam \readAddress[1]~I .oe_register_mode = "none";
+defparam \readAddress[1]~I .oe_sync_reset = "none";
+defparam \readAddress[1]~I .operation_mode = "input";
+defparam \readAddress[1]~I .output_async_reset = "none";
+defparam \readAddress[1]~I .output_power_up = "low";
+defparam \readAddress[1]~I .output_register_mode = "none";
+defparam \readAddress[1]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_D10,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+cycloneii_io \readAddress[2]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(readAddress[2]));
+// synopsys translate_off
+defparam \readAddress[2]~I .input_async_reset = "none";
+defparam \readAddress[2]~I .input_power_up = "low";
+defparam \readAddress[2]~I .input_register_mode = "none";
+defparam \readAddress[2]~I .input_sync_reset = "none";
+defparam \readAddress[2]~I .oe_async_reset = "none";
+defparam \readAddress[2]~I .oe_power_up = "low";
+defparam \readAddress[2]~I .oe_register_mode = "none";
+defparam \readAddress[2]~I .oe_sync_reset = "none";
+defparam \readAddress[2]~I .operation_mode = "input";
+defparam \readAddress[2]~I .output_async_reset = "none";
+defparam \readAddress[2]~I .output_power_up = "low";
+defparam \readAddress[2]~I .output_register_mode = "none";
+defparam \readAddress[2]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_AB4,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+cycloneii_io \readAddress[3]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(readAddress[3]));
+// synopsys translate_off
+defparam \readAddress[3]~I .input_async_reset = "none";
+defparam \readAddress[3]~I .input_power_up = "low";
+defparam \readAddress[3]~I .input_register_mode = "none";
+defparam \readAddress[3]~I .input_sync_reset = "none";
+defparam \readAddress[3]~I .oe_async_reset = "none";
+defparam \readAddress[3]~I .oe_power_up = "low";
+defparam \readAddress[3]~I .oe_register_mode = "none";
+defparam \readAddress[3]~I .oe_sync_reset = "none";
+defparam \readAddress[3]~I .operation_mode = "input";
+defparam \readAddress[3]~I .output_async_reset = "none";
+defparam \readAddress[3]~I .output_power_up = "low";
+defparam \readAddress[3]~I .output_register_mode = "none";
+defparam \readAddress[3]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_A9,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: Default
+cycloneii_io \readAddress[4]~I (
+	.datain(gnd),
+	.oe(gnd),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(readAddress[4]));
+// synopsys translate_off
+defparam \readAddress[4]~I .input_async_reset = "none";
+defparam \readAddress[4]~I .input_power_up = "low";
+defparam \readAddress[4]~I .input_register_mode = "none";
+defparam \readAddress[4]~I .input_sync_reset = "none";
+defparam \readAddress[4]~I .oe_async_reset = "none";
+defparam \readAddress[4]~I .oe_power_up = "low";
+defparam \readAddress[4]~I .oe_register_mode = "none";
+defparam \readAddress[4]~I .oe_sync_reset = "none";
+defparam \readAddress[4]~I .operation_mode = "input";
+defparam \readAddress[4]~I .output_async_reset = "none";
+defparam \readAddress[4]~I .output_power_up = "low";
+defparam \readAddress[4]~I .output_register_mode = "none";
+defparam \readAddress[4]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_C9,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[0]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[0]));
+// synopsys translate_off
+defparam \instruction[0]~I .input_async_reset = "none";
+defparam \instruction[0]~I .input_power_up = "low";
+defparam \instruction[0]~I .input_register_mode = "none";
+defparam \instruction[0]~I .input_sync_reset = "none";
+defparam \instruction[0]~I .oe_async_reset = "none";
+defparam \instruction[0]~I .oe_power_up = "low";
+defparam \instruction[0]~I .oe_register_mode = "none";
+defparam \instruction[0]~I .oe_sync_reset = "none";
+defparam \instruction[0]~I .operation_mode = "output";
+defparam \instruction[0]~I .output_async_reset = "none";
+defparam \instruction[0]~I .output_power_up = "low";
+defparam \instruction[0]~I .output_register_mode = "none";
+defparam \instruction[0]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_AF21,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[1]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[1]));
+// synopsys translate_off
+defparam \instruction[1]~I .input_async_reset = "none";
+defparam \instruction[1]~I .input_power_up = "low";
+defparam \instruction[1]~I .input_register_mode = "none";
+defparam \instruction[1]~I .input_sync_reset = "none";
+defparam \instruction[1]~I .oe_async_reset = "none";
+defparam \instruction[1]~I .oe_power_up = "low";
+defparam \instruction[1]~I .oe_register_mode = "none";
+defparam \instruction[1]~I .oe_sync_reset = "none";
+defparam \instruction[1]~I .operation_mode = "output";
+defparam \instruction[1]~I .output_async_reset = "none";
+defparam \instruction[1]~I .output_power_up = "low";
+defparam \instruction[1]~I .output_register_mode = "none";
+defparam \instruction[1]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_U21,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[2]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[2]));
+// synopsys translate_off
+defparam \instruction[2]~I .input_async_reset = "none";
+defparam \instruction[2]~I .input_power_up = "low";
+defparam \instruction[2]~I .input_register_mode = "none";
+defparam \instruction[2]~I .input_sync_reset = "none";
+defparam \instruction[2]~I .oe_async_reset = "none";
+defparam \instruction[2]~I .oe_power_up = "low";
+defparam \instruction[2]~I .oe_register_mode = "none";
+defparam \instruction[2]~I .oe_sync_reset = "none";
+defparam \instruction[2]~I .operation_mode = "output";
+defparam \instruction[2]~I .output_async_reset = "none";
+defparam \instruction[2]~I .output_power_up = "low";
+defparam \instruction[2]~I .output_register_mode = "none";
+defparam \instruction[2]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_G10,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[3]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[3]));
+// synopsys translate_off
+defparam \instruction[3]~I .input_async_reset = "none";
+defparam \instruction[3]~I .input_power_up = "low";
+defparam \instruction[3]~I .input_register_mode = "none";
+defparam \instruction[3]~I .input_sync_reset = "none";
+defparam \instruction[3]~I .oe_async_reset = "none";
+defparam \instruction[3]~I .oe_power_up = "low";
+defparam \instruction[3]~I .oe_register_mode = "none";
+defparam \instruction[3]~I .oe_sync_reset = "none";
+defparam \instruction[3]~I .operation_mode = "output";
+defparam \instruction[3]~I .output_async_reset = "none";
+defparam \instruction[3]~I .output_power_up = "low";
+defparam \instruction[3]~I .output_register_mode = "none";
+defparam \instruction[3]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_U26,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[4]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[4]));
+// synopsys translate_off
+defparam \instruction[4]~I .input_async_reset = "none";
+defparam \instruction[4]~I .input_power_up = "low";
+defparam \instruction[4]~I .input_register_mode = "none";
+defparam \instruction[4]~I .input_sync_reset = "none";
+defparam \instruction[4]~I .oe_async_reset = "none";
+defparam \instruction[4]~I .oe_power_up = "low";
+defparam \instruction[4]~I .oe_register_mode = "none";
+defparam \instruction[4]~I .oe_sync_reset = "none";
+defparam \instruction[4]~I .operation_mode = "output";
+defparam \instruction[4]~I .output_async_reset = "none";
+defparam \instruction[4]~I .output_power_up = "low";
+defparam \instruction[4]~I .output_register_mode = "none";
+defparam \instruction[4]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_G9,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[5]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[5]));
+// synopsys translate_off
+defparam \instruction[5]~I .input_async_reset = "none";
+defparam \instruction[5]~I .input_power_up = "low";
+defparam \instruction[5]~I .input_register_mode = "none";
+defparam \instruction[5]~I .input_sync_reset = "none";
+defparam \instruction[5]~I .oe_async_reset = "none";
+defparam \instruction[5]~I .oe_power_up = "low";
+defparam \instruction[5]~I .oe_register_mode = "none";
+defparam \instruction[5]~I .oe_sync_reset = "none";
+defparam \instruction[5]~I .operation_mode = "output";
+defparam \instruction[5]~I .output_async_reset = "none";
+defparam \instruction[5]~I .output_power_up = "low";
+defparam \instruction[5]~I .output_register_mode = "none";
+defparam \instruction[5]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_J6,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[6]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[6]));
+// synopsys translate_off
+defparam \instruction[6]~I .input_async_reset = "none";
+defparam \instruction[6]~I .input_power_up = "low";
+defparam \instruction[6]~I .input_register_mode = "none";
+defparam \instruction[6]~I .input_sync_reset = "none";
+defparam \instruction[6]~I .oe_async_reset = "none";
+defparam \instruction[6]~I .oe_power_up = "low";
+defparam \instruction[6]~I .oe_register_mode = "none";
+defparam \instruction[6]~I .oe_sync_reset = "none";
+defparam \instruction[6]~I .operation_mode = "output";
+defparam \instruction[6]~I .output_async_reset = "none";
+defparam \instruction[6]~I .output_power_up = "low";
+defparam \instruction[6]~I .output_register_mode = "none";
+defparam \instruction[6]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_AE23,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[7]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[7]));
+// synopsys translate_off
+defparam \instruction[7]~I .input_async_reset = "none";
+defparam \instruction[7]~I .input_power_up = "low";
+defparam \instruction[7]~I .input_register_mode = "none";
+defparam \instruction[7]~I .input_sync_reset = "none";
+defparam \instruction[7]~I .oe_async_reset = "none";
+defparam \instruction[7]~I .oe_power_up = "low";
+defparam \instruction[7]~I .oe_register_mode = "none";
+defparam \instruction[7]~I .oe_sync_reset = "none";
+defparam \instruction[7]~I .operation_mode = "output";
+defparam \instruction[7]~I .output_async_reset = "none";
+defparam \instruction[7]~I .output_power_up = "low";
+defparam \instruction[7]~I .output_register_mode = "none";
+defparam \instruction[7]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_C11,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[8]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[8]));
+// synopsys translate_off
+defparam \instruction[8]~I .input_async_reset = "none";
+defparam \instruction[8]~I .input_power_up = "low";
+defparam \instruction[8]~I .input_register_mode = "none";
+defparam \instruction[8]~I .input_sync_reset = "none";
+defparam \instruction[8]~I .oe_async_reset = "none";
+defparam \instruction[8]~I .oe_power_up = "low";
+defparam \instruction[8]~I .oe_register_mode = "none";
+defparam \instruction[8]~I .oe_sync_reset = "none";
+defparam \instruction[8]~I .operation_mode = "output";
+defparam \instruction[8]~I .output_async_reset = "none";
+defparam \instruction[8]~I .output_power_up = "low";
+defparam \instruction[8]~I .output_register_mode = "none";
+defparam \instruction[8]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_AE20,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[9]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[9]));
+// synopsys translate_off
+defparam \instruction[9]~I .input_async_reset = "none";
+defparam \instruction[9]~I .input_power_up = "low";
+defparam \instruction[9]~I .input_register_mode = "none";
+defparam \instruction[9]~I .input_sync_reset = "none";
+defparam \instruction[9]~I .oe_async_reset = "none";
+defparam \instruction[9]~I .oe_power_up = "low";
+defparam \instruction[9]~I .oe_register_mode = "none";
+defparam \instruction[9]~I .oe_sync_reset = "none";
+defparam \instruction[9]~I .operation_mode = "output";
+defparam \instruction[9]~I .output_async_reset = "none";
+defparam \instruction[9]~I .output_power_up = "low";
+defparam \instruction[9]~I .output_register_mode = "none";
+defparam \instruction[9]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_A4,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[10]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[10]));
+// synopsys translate_off
+defparam \instruction[10]~I .input_async_reset = "none";
+defparam \instruction[10]~I .input_power_up = "low";
+defparam \instruction[10]~I .input_register_mode = "none";
+defparam \instruction[10]~I .input_sync_reset = "none";
+defparam \instruction[10]~I .oe_async_reset = "none";
+defparam \instruction[10]~I .oe_power_up = "low";
+defparam \instruction[10]~I .oe_register_mode = "none";
+defparam \instruction[10]~I .oe_sync_reset = "none";
+defparam \instruction[10]~I .operation_mode = "output";
+defparam \instruction[10]~I .output_async_reset = "none";
+defparam \instruction[10]~I .output_power_up = "low";
+defparam \instruction[10]~I .output_register_mode = "none";
+defparam \instruction[10]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_T24,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[11]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[11]));
+// synopsys translate_off
+defparam \instruction[11]~I .input_async_reset = "none";
+defparam \instruction[11]~I .input_power_up = "low";
+defparam \instruction[11]~I .input_register_mode = "none";
+defparam \instruction[11]~I .input_sync_reset = "none";
+defparam \instruction[11]~I .oe_async_reset = "none";
+defparam \instruction[11]~I .oe_power_up = "low";
+defparam \instruction[11]~I .oe_register_mode = "none";
+defparam \instruction[11]~I .oe_sync_reset = "none";
+defparam \instruction[11]~I .operation_mode = "output";
+defparam \instruction[11]~I .output_async_reset = "none";
+defparam \instruction[11]~I .output_power_up = "low";
+defparam \instruction[11]~I .output_register_mode = "none";
+defparam \instruction[11]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_A7,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[12]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[12]));
+// synopsys translate_off
+defparam \instruction[12]~I .input_async_reset = "none";
+defparam \instruction[12]~I .input_power_up = "low";
+defparam \instruction[12]~I .input_register_mode = "none";
+defparam \instruction[12]~I .input_sync_reset = "none";
+defparam \instruction[12]~I .oe_async_reset = "none";
+defparam \instruction[12]~I .oe_power_up = "low";
+defparam \instruction[12]~I .oe_register_mode = "none";
+defparam \instruction[12]~I .oe_sync_reset = "none";
+defparam \instruction[12]~I .operation_mode = "output";
+defparam \instruction[12]~I .output_async_reset = "none";
+defparam \instruction[12]~I .output_power_up = "low";
+defparam \instruction[12]~I .output_register_mode = "none";
+defparam \instruction[12]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_H4,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[13]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[13]));
+// synopsys translate_off
+defparam \instruction[13]~I .input_async_reset = "none";
+defparam \instruction[13]~I .input_power_up = "low";
+defparam \instruction[13]~I .input_register_mode = "none";
+defparam \instruction[13]~I .input_sync_reset = "none";
+defparam \instruction[13]~I .oe_async_reset = "none";
+defparam \instruction[13]~I .oe_power_up = "low";
+defparam \instruction[13]~I .oe_register_mode = "none";
+defparam \instruction[13]~I .oe_sync_reset = "none";
+defparam \instruction[13]~I .operation_mode = "output";
+defparam \instruction[13]~I .output_async_reset = "none";
+defparam \instruction[13]~I .output_power_up = "low";
+defparam \instruction[13]~I .output_register_mode = "none";
+defparam \instruction[13]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_AC10,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[14]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[14]));
+// synopsys translate_off
+defparam \instruction[14]~I .input_async_reset = "none";
+defparam \instruction[14]~I .input_power_up = "low";
+defparam \instruction[14]~I .input_register_mode = "none";
+defparam \instruction[14]~I .input_sync_reset = "none";
+defparam \instruction[14]~I .oe_async_reset = "none";
+defparam \instruction[14]~I .oe_power_up = "low";
+defparam \instruction[14]~I .oe_register_mode = "none";
+defparam \instruction[14]~I .oe_sync_reset = "none";
+defparam \instruction[14]~I .operation_mode = "output";
+defparam \instruction[14]~I .output_async_reset = "none";
+defparam \instruction[14]~I .output_power_up = "low";
+defparam \instruction[14]~I .output_register_mode = "none";
+defparam \instruction[14]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_AB26,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[15]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[15]));
+// synopsys translate_off
+defparam \instruction[15]~I .input_async_reset = "none";
+defparam \instruction[15]~I .input_power_up = "low";
+defparam \instruction[15]~I .input_register_mode = "none";
+defparam \instruction[15]~I .input_sync_reset = "none";
+defparam \instruction[15]~I .oe_async_reset = "none";
+defparam \instruction[15]~I .oe_power_up = "low";
+defparam \instruction[15]~I .oe_register_mode = "none";
+defparam \instruction[15]~I .oe_sync_reset = "none";
+defparam \instruction[15]~I .operation_mode = "output";
+defparam \instruction[15]~I .output_async_reset = "none";
+defparam \instruction[15]~I .output_power_up = "low";
+defparam \instruction[15]~I .output_register_mode = "none";
+defparam \instruction[15]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_P6,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[16]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[16]));
+// synopsys translate_off
+defparam \instruction[16]~I .input_async_reset = "none";
+defparam \instruction[16]~I .input_power_up = "low";
+defparam \instruction[16]~I .input_register_mode = "none";
+defparam \instruction[16]~I .input_sync_reset = "none";
+defparam \instruction[16]~I .oe_async_reset = "none";
+defparam \instruction[16]~I .oe_power_up = "low";
+defparam \instruction[16]~I .oe_register_mode = "none";
+defparam \instruction[16]~I .oe_sync_reset = "none";
+defparam \instruction[16]~I .operation_mode = "output";
+defparam \instruction[16]~I .output_async_reset = "none";
+defparam \instruction[16]~I .output_power_up = "low";
+defparam \instruction[16]~I .output_register_mode = "none";
+defparam \instruction[16]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_C7,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[17]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[17]));
+// synopsys translate_off
+defparam \instruction[17]~I .input_async_reset = "none";
+defparam \instruction[17]~I .input_power_up = "low";
+defparam \instruction[17]~I .input_register_mode = "none";
+defparam \instruction[17]~I .input_sync_reset = "none";
+defparam \instruction[17]~I .oe_async_reset = "none";
+defparam \instruction[17]~I .oe_power_up = "low";
+defparam \instruction[17]~I .oe_register_mode = "none";
+defparam \instruction[17]~I .oe_sync_reset = "none";
+defparam \instruction[17]~I .operation_mode = "output";
+defparam \instruction[17]~I .output_async_reset = "none";
+defparam \instruction[17]~I .output_power_up = "low";
+defparam \instruction[17]~I .output_register_mode = "none";
+defparam \instruction[17]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_AA18,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[18]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[18]));
+// synopsys translate_off
+defparam \instruction[18]~I .input_async_reset = "none";
+defparam \instruction[18]~I .input_power_up = "low";
+defparam \instruction[18]~I .input_register_mode = "none";
+defparam \instruction[18]~I .input_sync_reset = "none";
+defparam \instruction[18]~I .oe_async_reset = "none";
+defparam \instruction[18]~I .oe_power_up = "low";
+defparam \instruction[18]~I .oe_register_mode = "none";
+defparam \instruction[18]~I .oe_sync_reset = "none";
+defparam \instruction[18]~I .operation_mode = "output";
+defparam \instruction[18]~I .output_async_reset = "none";
+defparam \instruction[18]~I .output_power_up = "low";
+defparam \instruction[18]~I .output_register_mode = "none";
+defparam \instruction[18]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_D7,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[19]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[19]));
+// synopsys translate_off
+defparam \instruction[19]~I .input_async_reset = "none";
+defparam \instruction[19]~I .input_power_up = "low";
+defparam \instruction[19]~I .input_register_mode = "none";
+defparam \instruction[19]~I .input_sync_reset = "none";
+defparam \instruction[19]~I .oe_async_reset = "none";
+defparam \instruction[19]~I .oe_power_up = "low";
+defparam \instruction[19]~I .oe_register_mode = "none";
+defparam \instruction[19]~I .oe_sync_reset = "none";
+defparam \instruction[19]~I .operation_mode = "output";
+defparam \instruction[19]~I .output_async_reset = "none";
+defparam \instruction[19]~I .output_power_up = "low";
+defparam \instruction[19]~I .output_register_mode = "none";
+defparam \instruction[19]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_U9,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[20]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[20]));
+// synopsys translate_off
+defparam \instruction[20]~I .input_async_reset = "none";
+defparam \instruction[20]~I .input_power_up = "low";
+defparam \instruction[20]~I .input_register_mode = "none";
+defparam \instruction[20]~I .input_sync_reset = "none";
+defparam \instruction[20]~I .oe_async_reset = "none";
+defparam \instruction[20]~I .oe_power_up = "low";
+defparam \instruction[20]~I .oe_register_mode = "none";
+defparam \instruction[20]~I .oe_sync_reset = "none";
+defparam \instruction[20]~I .operation_mode = "output";
+defparam \instruction[20]~I .output_async_reset = "none";
+defparam \instruction[20]~I .output_power_up = "low";
+defparam \instruction[20]~I .output_register_mode = "none";
+defparam \instruction[20]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_J14,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[21]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[21]));
+// synopsys translate_off
+defparam \instruction[21]~I .input_async_reset = "none";
+defparam \instruction[21]~I .input_power_up = "low";
+defparam \instruction[21]~I .input_register_mode = "none";
+defparam \instruction[21]~I .input_sync_reset = "none";
+defparam \instruction[21]~I .oe_async_reset = "none";
+defparam \instruction[21]~I .oe_power_up = "low";
+defparam \instruction[21]~I .oe_register_mode = "none";
+defparam \instruction[21]~I .oe_sync_reset = "none";
+defparam \instruction[21]~I .operation_mode = "output";
+defparam \instruction[21]~I .output_async_reset = "none";
+defparam \instruction[21]~I .output_power_up = "low";
+defparam \instruction[21]~I .output_register_mode = "none";
+defparam \instruction[21]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_D12,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[22]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[22]));
+// synopsys translate_off
+defparam \instruction[22]~I .input_async_reset = "none";
+defparam \instruction[22]~I .input_power_up = "low";
+defparam \instruction[22]~I .input_register_mode = "none";
+defparam \instruction[22]~I .input_sync_reset = "none";
+defparam \instruction[22]~I .oe_async_reset = "none";
+defparam \instruction[22]~I .oe_power_up = "low";
+defparam \instruction[22]~I .oe_register_mode = "none";
+defparam \instruction[22]~I .oe_sync_reset = "none";
+defparam \instruction[22]~I .operation_mode = "output";
+defparam \instruction[22]~I .output_async_reset = "none";
+defparam \instruction[22]~I .output_power_up = "low";
+defparam \instruction[22]~I .output_register_mode = "none";
+defparam \instruction[22]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_F10,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[23]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[23]));
+// synopsys translate_off
+defparam \instruction[23]~I .input_async_reset = "none";
+defparam \instruction[23]~I .input_power_up = "low";
+defparam \instruction[23]~I .input_register_mode = "none";
+defparam \instruction[23]~I .input_sync_reset = "none";
+defparam \instruction[23]~I .oe_async_reset = "none";
+defparam \instruction[23]~I .oe_power_up = "low";
+defparam \instruction[23]~I .oe_register_mode = "none";
+defparam \instruction[23]~I .oe_sync_reset = "none";
+defparam \instruction[23]~I .operation_mode = "output";
+defparam \instruction[23]~I .output_async_reset = "none";
+defparam \instruction[23]~I .output_power_up = "low";
+defparam \instruction[23]~I .output_register_mode = "none";
+defparam \instruction[23]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_D5,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[24]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[24]));
+// synopsys translate_off
+defparam \instruction[24]~I .input_async_reset = "none";
+defparam \instruction[24]~I .input_power_up = "low";
+defparam \instruction[24]~I .input_register_mode = "none";
+defparam \instruction[24]~I .input_sync_reset = "none";
+defparam \instruction[24]~I .oe_async_reset = "none";
+defparam \instruction[24]~I .oe_power_up = "low";
+defparam \instruction[24]~I .oe_register_mode = "none";
+defparam \instruction[24]~I .oe_sync_reset = "none";
+defparam \instruction[24]~I .operation_mode = "output";
+defparam \instruction[24]~I .output_async_reset = "none";
+defparam \instruction[24]~I .output_power_up = "low";
+defparam \instruction[24]~I .output_register_mode = "none";
+defparam \instruction[24]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_B21,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[25]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[25]));
+// synopsys translate_off
+defparam \instruction[25]~I .input_async_reset = "none";
+defparam \instruction[25]~I .input_power_up = "low";
+defparam \instruction[25]~I .input_register_mode = "none";
+defparam \instruction[25]~I .input_sync_reset = "none";
+defparam \instruction[25]~I .oe_async_reset = "none";
+defparam \instruction[25]~I .oe_power_up = "low";
+defparam \instruction[25]~I .oe_register_mode = "none";
+defparam \instruction[25]~I .oe_sync_reset = "none";
+defparam \instruction[25]~I .operation_mode = "output";
+defparam \instruction[25]~I .output_async_reset = "none";
+defparam \instruction[25]~I .output_power_up = "low";
+defparam \instruction[25]~I .output_register_mode = "none";
+defparam \instruction[25]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_Y18,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[26]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[26]));
+// synopsys translate_off
+defparam \instruction[26]~I .input_async_reset = "none";
+defparam \instruction[26]~I .input_power_up = "low";
+defparam \instruction[26]~I .input_register_mode = "none";
+defparam \instruction[26]~I .input_sync_reset = "none";
+defparam \instruction[26]~I .oe_async_reset = "none";
+defparam \instruction[26]~I .oe_power_up = "low";
+defparam \instruction[26]~I .oe_register_mode = "none";
+defparam \instruction[26]~I .oe_sync_reset = "none";
+defparam \instruction[26]~I .operation_mode = "output";
+defparam \instruction[26]~I .output_async_reset = "none";
+defparam \instruction[26]~I .output_power_up = "low";
+defparam \instruction[26]~I .output_register_mode = "none";
+defparam \instruction[26]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_H8,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[27]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[27]));
+// synopsys translate_off
+defparam \instruction[27]~I .input_async_reset = "none";
+defparam \instruction[27]~I .input_power_up = "low";
+defparam \instruction[27]~I .input_register_mode = "none";
+defparam \instruction[27]~I .input_sync_reset = "none";
+defparam \instruction[27]~I .oe_async_reset = "none";
+defparam \instruction[27]~I .oe_power_up = "low";
+defparam \instruction[27]~I .oe_register_mode = "none";
+defparam \instruction[27]~I .oe_sync_reset = "none";
+defparam \instruction[27]~I .operation_mode = "output";
+defparam \instruction[27]~I .output_async_reset = "none";
+defparam \instruction[27]~I .output_power_up = "low";
+defparam \instruction[27]~I .output_register_mode = "none";
+defparam \instruction[27]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_A10,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[28]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[28]));
+// synopsys translate_off
+defparam \instruction[28]~I .input_async_reset = "none";
+defparam \instruction[28]~I .input_power_up = "low";
+defparam \instruction[28]~I .input_register_mode = "none";
+defparam \instruction[28]~I .input_sync_reset = "none";
+defparam \instruction[28]~I .oe_async_reset = "none";
+defparam \instruction[28]~I .oe_power_up = "low";
+defparam \instruction[28]~I .oe_register_mode = "none";
+defparam \instruction[28]~I .oe_sync_reset = "none";
+defparam \instruction[28]~I .operation_mode = "output";
+defparam \instruction[28]~I .output_async_reset = "none";
+defparam \instruction[28]~I .output_power_up = "low";
+defparam \instruction[28]~I .output_register_mode = "none";
+defparam \instruction[28]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_B19,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[29]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[29]));
+// synopsys translate_off
+defparam \instruction[29]~I .input_async_reset = "none";
+defparam \instruction[29]~I .input_power_up = "low";
+defparam \instruction[29]~I .input_register_mode = "none";
+defparam \instruction[29]~I .input_sync_reset = "none";
+defparam \instruction[29]~I .oe_async_reset = "none";
+defparam \instruction[29]~I .oe_power_up = "low";
+defparam \instruction[29]~I .oe_register_mode = "none";
+defparam \instruction[29]~I .oe_sync_reset = "none";
+defparam \instruction[29]~I .operation_mode = "output";
+defparam \instruction[29]~I .output_async_reset = "none";
+defparam \instruction[29]~I .output_power_up = "low";
+defparam \instruction[29]~I .output_register_mode = "none";
+defparam \instruction[29]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_B10,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[30]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[30]));
+// synopsys translate_off
+defparam \instruction[30]~I .input_async_reset = "none";
+defparam \instruction[30]~I .input_power_up = "low";
+defparam \instruction[30]~I .input_register_mode = "none";
+defparam \instruction[30]~I .input_sync_reset = "none";
+defparam \instruction[30]~I .oe_async_reset = "none";
+defparam \instruction[30]~I .oe_power_up = "low";
+defparam \instruction[30]~I .oe_register_mode = "none";
+defparam \instruction[30]~I .oe_sync_reset = "none";
+defparam \instruction[30]~I .operation_mode = "output";
+defparam \instruction[30]~I .output_async_reset = "none";
+defparam \instruction[30]~I .output_power_up = "low";
+defparam \instruction[30]~I .output_register_mode = "none";
+defparam \instruction[30]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+// Location: PIN_K9,	 I/O Standard: 3.3-V LVTTL,	 Current Strength: 24mA
+cycloneii_io \instruction[31]~I (
+	.datain(gnd),
+	.oe(vcc),
+	.outclk(gnd),
+	.outclkena(vcc),
+	.inclk(gnd),
+	.inclkena(vcc),
+	.areset(gnd),
+	.sreset(gnd),
+	.differentialin(gnd),
+	.linkin(gnd),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.devoe(devoe),
+	.combout(),
+	.regout(),
+	.differentialout(),
+	.linkout(),
+	.padio(instruction[31]));
+// synopsys translate_off
+defparam \instruction[31]~I .input_async_reset = "none";
+defparam \instruction[31]~I .input_power_up = "low";
+defparam \instruction[31]~I .input_register_mode = "none";
+defparam \instruction[31]~I .input_sync_reset = "none";
+defparam \instruction[31]~I .oe_async_reset = "none";
+defparam \instruction[31]~I .oe_power_up = "low";
+defparam \instruction[31]~I .oe_register_mode = "none";
+defparam \instruction[31]~I .oe_sync_reset = "none";
+defparam \instruction[31]~I .operation_mode = "output";
+defparam \instruction[31]~I .output_async_reset = "none";
+defparam \instruction[31]~I .output_power_up = "low";
+defparam \instruction[31]~I .output_register_mode = "none";
+defparam \instruction[31]~I .output_sync_reset = "none";
+// synopsys translate_on
+
+endmodule

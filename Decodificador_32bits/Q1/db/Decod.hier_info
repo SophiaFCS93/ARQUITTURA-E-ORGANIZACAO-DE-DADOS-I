@@ -1,0 +1,38 @@
+|Decod
+SW[0] => SW[0].IN1
+SW[1] => SW[1].IN1
+SW[2] => SW[2].IN1
+SW[3] => SW[3].IN1
+SW[4] => SW[4].IN1
+SW[5] => SW[5].IN1
+SW[6] => SW[6].IN1
+HEX0[6] <= DecodInstancia:decodd_inst.outputSegmentos
+HEX0[5] <= DecodInstancia:decodd_inst.outputSegmentos
+HEX0[4] <= DecodInstancia:decodd_inst.outputSegmentos
+HEX0[3] <= DecodInstancia:decodd_inst.outputSegmentos
+HEX0[2] <= DecodInstancia:decodd_inst.outputSegmentos
+HEX0[1] <= DecodInstancia:decodd_inst.outputSegmentos
+HEX0[0] <= DecodInstancia:decodd_inst.outputSegmentos
+DECIMAL[0] <= SW[0].DB_MAX_OUTPUT_PORT_TYPE
+DECIMAL[1] <= SW[1].DB_MAX_OUTPUT_PORT_TYPE
+DECIMAL[2] <= SW[2].DB_MAX_OUTPUT_PORT_TYPE
+DECIMAL[3] <= SW[3].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|Decod|DecodInstancia:decodd_inst
+entradaBin[0] => Decoder0.IN6
+entradaBin[1] => Decoder0.IN5
+entradaBin[2] => Decoder0.IN4
+entradaBin[3] => Decoder0.IN3
+entradaBin[4] => Decoder0.IN2
+entradaBin[5] => Decoder0.IN1
+entradaBin[6] => Decoder0.IN0
+outputSegmentos[6] <= WideOr6.DB_MAX_OUTPUT_PORT_TYPE
+outputSegmentos[5] <= WideOr5.DB_MAX_OUTPUT_PORT_TYPE
+outputSegmentos[4] <= WideOr4.DB_MAX_OUTPUT_PORT_TYPE
+outputSegmentos[3] <= WideOr3.DB_MAX_OUTPUT_PORT_TYPE
+outputSegmentos[2] <= WideOr2.DB_MAX_OUTPUT_PORT_TYPE
+outputSegmentos[1] <= WideOr1.DB_MAX_OUTPUT_PORT_TYPE
+outputSegmentos[0] <= WideOr0.DB_MAX_OUTPUT_PORT_TYPE
+
+
